@@ -2,7 +2,9 @@
 
 **姐妹功课 · 公众号信息雷达**
 
-给「姐妹功课」后面每天找选题用的：**灯塔专业版全网剧集/综艺日榜** + GitHub 上可用的文娱热榜源 + 可复跑的采集/核验脚本 + 每日传播分析 SOP + 新的 `gzh-sisters` 写作 skill。
+给「姐妹功课」后面每天找选题用的：**灯塔专业版全网剧集/综艺日榜** + GitHub 上可用的文娱热榜源 + 可复跑的采集/核验脚本 + 每日信息筛选与八卦选题 SOP + 新的 `gzh-sisters` 写作 skill。
+
+> 2026-12-27 15:55 用户纠偏：剧综成稿要写**娱乐八卦/吃瓜**（人物关系、旧怨、结局、争议），不是行业分析；本仓库的榜单/份额只做“这瓜有多热”的背景。
 
 ![Node](https://img.shields.io/badge/node-%E2%89%A520-339933) ![License](https://img.shields.io/badge/license-MIT-blue)
 
@@ -99,7 +101,7 @@ npm run social -- --date=2026-12-26 --top=10
 - [jinzc/entertainment-ranking](https://github.com/jinzc/entertainment-ranking)：每小时文娱热榜聚合；本仓库 `social-check.js` 就用它的 JSON。
 - [zcx220963-maker/dailyhot](https://github.com/zcx220963-maker/dailyhot)、[ItQianChen/news-summary](https://github.com/ItQianChen/news-summary)：通用热榜→LLM 报告的参考。
 
-**没搜到现成的“灯塔剧综日榜→传播分析→公众号选题”一体项目**，所以把接口、脚本、SOP 和 skill 自己接起来了。
+**没搜到现成的“灯塔剧综日榜→娱乐八卦选题→公众号”一体项目**，所以把接口、脚本、SOP 和 skill 自己接起来了。
 
 ## 每日自动更新
 
