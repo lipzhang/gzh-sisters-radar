@@ -68,5 +68,5 @@ https://raw.githubusercontent.com/jinzc/entertainment-ranking/main/data/entertai
 
 - 只看到 `SUCCESS` 不代表数据可信：灯塔 `beaconviewhot` 的 200 里全是同值 194966，一眼假；要抽查值有没有变化、是否重复。
 - 有的仓库 star 高但只是“聚合了别人的 README”；真正能用的往往是刚创建的 0 star 小项目（sunrain-dashboard、rex-modules 都是）。
-- 聚合榜单不能当官方 API：它的数据来自 tophub + 原站；有假数据/延迟/术语差异，标清“据某聚合源，2026-12-27 13:25 快照”。
+- 聚合榜单不能当官方 API：它的数据来自 tophub + 原站；有假数据/延迟/术语差异，标清“据某聚合源，2026-12-27 13:35 快照”。
 - 平台数据不是全平台：灯塔的正片播放不包括盗版、海外、站内 UGC 剪辑；只衡量它覆盖的播放。

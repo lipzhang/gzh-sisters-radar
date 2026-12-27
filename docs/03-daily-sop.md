@@ -6,6 +6,7 @@
 
 - 灯塔的**前一日完整日榜**约次日 08:00 前更新完。手动跑：09:00 之后默认取昨天。
 - 仓库的 GitHub Actions 默认在 **09:30 北京时间（01:30 UTC）** 跑一次，见 `.github/workflows/daily-dengta.yml`。
+- **实测坑**：2026-12-27 首次 Actions 跑 `fetch` 全报 `fetch failed`（GitHub 的 Ubuntu runner 默认用 Node 20 经 IPv6 解析）；在 job env 设 `NODE_OPTIONS=--dns-result-order=ipv4first` 后，抓取→社交核验→提交整条链成功。这个 env 别删。
 - 页面默认显示的是**北京时间当天的实时榜**。要写「今日实时」，必须标「实时、未收官」，不能和全日榜混用。
 
 ## 1. 拉榜（一条命令）
