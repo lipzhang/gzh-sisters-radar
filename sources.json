@@ -1,0 +1,76 @@
+{
+  "updated": "2026-12-27",
+  "primary": {
+    "id": "dengta_h5_daily_board",
+    "name": "灯塔专业版 · 官方 H5 网播日榜",
+    "page": "https://dengtapro.taopiaopiao.com/webcasts.html?pageRadiusColor=4884ff",
+    "api_base": "https://acs.m.taopiaopiao.com/h5/",
+    "apis": [
+      "mtop.alipictures.gravitywave.media.config.get",
+      "mtop.alipictures.gravitywave.media.rank.list"
+    ],
+    "auth": "匿名 H5 cookie（_m_h5_tk）+ MD5 签名的 MTop 接口；无账号登录",
+    "script": "fetch-daily.js",
+    "categories": {
+      "drama": {
+        "configCode": "1",
+        "typeCode": "12",
+        "platformCode": "beaconmarketshare_play_vv"
+      },
+      "variety": {
+        "configCode": "2",
+        "typeCode": "34",
+        "platformCode": "beaconmarketshare"
+      }
+    },
+    "verified": "2026-12-27",
+    "notes": "网页内部接口，不是公开开发者 API；无 SLA；只作内部低频选题。剧集与综艺的指标口径不同。"
+  },
+  "cross_check": {
+    "id": "entertainment-ranking",
+    "name": "jinzc/entertainment-ranking（GitHub 聚合）",
+    "repo": "https://github.com/jinzc/entertainment-ranking",
+    "data_url": "https://raw.githubusercontent.com/jinzc/entertainment-ranking/main/data/entertainment_data.json",
+    "use": "按节目名模糊匹配微博文娱/抖音娱乐/B站娱乐/豆瓣热门剧集等，只作传播线索",
+    "script": "social-check.js",
+    "verified": "2026-12-27",
+    "notes": "不是原始平台 API；heat 不可当官方播放量。写前回原链接核实。"
+  },
+  "reference_projects": [
+    {
+      "repo": "https://github.com/hentailong/sunrain-dashboard",
+      "what": "灯塔 H5→v3.0 JSON 的接入验证与单剧看板（剧集）",
+      "path": "docs/dengta-data-access.md · backend/dengta_api.py"
+    },
+    {
+      "repo": "https://github.com/2698228164/rex-modules",
+      "what": "灯塔热播动漫（Datart 分享页）日/周/月榜",
+      "path": "modules/dengta-hot-anime.js"
+    },
+    {
+      "repo": "https://github.com/2kuai/RexWidgets",
+      "what": "猫眼网播热度：剧集/综艺，分平台",
+      "path": "scripts/update-data.js · data/maoyan-web-heat.json"
+    },
+    {
+      "repo": "https://github.com/jinzc/entertainment-ranking",
+      "what": "每小时文娱热榜聚合 JSON（微博/抖音/百度/B站/豆瓣）",
+      "path": "data/entertainment_data.json"
+    },
+    {
+      "repo": "https://github.com/zcx220963-maker/dailyhot",
+      "what": "多平台热榜 → LLM 报告 / 追问",
+      "path": "FastAPI + Next.js"
+    },
+    {
+      "repo": "https://github.com/ItQianChen/news-summary",
+      "what": "多平台热榜/评论 → 事件聚类 → Markdown 日报",
+      "path": "src/main.py"
+    },
+    {
+      "repo": "https://github.com/jxxghp/moviepilot-plugins",
+      "what": "含猫眼剧集/网综榜订阅插件（页面校验）",
+      "path": "plugins.v2 / plugins.v3"
+    }
+  ]
+}

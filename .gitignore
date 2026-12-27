@@ -1,0 +1,9 @@
+node_modules/
+*.log
+*.tmp
+Thumbs.db
+.DS_Store
+.env
+.env.*
+mp-storage*.json
+account-config.js

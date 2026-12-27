@@ -1,0 +1,2460 @@
+{
+  "schemaVersion": 1,
+  "reportKind": "final",
+  "reportDate": "2026-12-23",
+  "generatedAt": "2026-12-27T05:30:23.504Z",
+  "source": {
+    "name": "灯塔专业版官方 H5 网播日榜",
+    "page": "https://dengtapro.taopiaopiao.com/webcasts.html?pageRadiusColor=4884ff",
+    "access": "官方 H5 匿名 MTop 接口 v3.0（无账号登录）",
+    "disclaimer": "网页内部接口，非公开开发者 API；仅作内部选题参考，可能变更。"
+  },
+  "categories": {
+    "drama": {
+      "key": "drama",
+      "label": "剧集",
+      "note": "剧集（全网：电视剧+网剧）",
+      "reportDate": "2026-12-23",
+      "request": {
+        "configCode": "1",
+        "typeCode": "12",
+        "platformCode": "beaconmarketshare_play_vv",
+        "showDate": "20261223",
+        "dateType": "0",
+        "isLoop": false
+      },
+      "titleInfo": {
+        "leftTitleName1": "排名",
+        "columnName1": "正片播放量",
+        "leftTitleName2": "节目",
+        "title": "全网正片播放量"
+      },
+      "tips": "为帮助行业对网播节目表现做有效衡量，灯塔尝试对网播指标体系做如下升级：\n\n根据优酷、爱奇艺、腾讯视频、芒果TV等平台单部作品当日实时累计正片播放数据进行排序展示\n1.正片播放量：统计所选周期内某剧集产生的正片有效播放量，真实反映节目有效播放数据，排除预告片、花絮、特辑等干扰，去除异常播放数据\n2.大盘正片总播放量：统计所选周期内，所有热播剧集产生的正片有效播放量之和\n3.正片播放市占率：所选周期内，某剧集正片有效播放量/所有热播剧集正片有效播放量之和\n\n由于数据算法持续升级，统计正片播放量过程中有概率出现小幅数据波动或延时",
+      "tabList": [],
+      "calendar": {
+        "showDate": "20261223",
+        "startDate": "20240101",
+        "endDate": "20261227",
+        "defaultDateType": "0"
+      },
+      "market": {
+        "gmtModified": 1798066360000,
+        "vvCnt": 210330720,
+        "vvCntWithUnit": {
+          "unit": "亿",
+          "value": "2.10"
+        }
+      },
+      "capturedAt": "2026-12-27T05:30:23.504Z",
+      "rows": [
+        {
+          "rank": 1,
+          "mediaId": "1540783",
+          "name": "云初令",
+          "sharePct": 11.19099348079147,
+          "vvCnt": 23532813,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "2353.2"
+          },
+          "shownValue": "11.19",
+          "platforms": "爱奇艺独播",
+          "platformCode": "iqiyi",
+          "genres": [
+            "古装",
+            "剧情"
+          ],
+          "openDay": "20261209",
+          "openDayStr": "上线15天",
+          "daysOnline": 15,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1540783",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN014JC0kE9xZxD1wqmG_!!6000000000544-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 2,
+          "mediaId": "1543705",
+          "name": "新聊斋",
+          "sharePct": 10.569930493168219,
+          "vvCnt": 22226820,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "2222.6"
+          },
+          "shownValue": "10.57",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "奇幻",
+            "爱情",
+            "古装"
+          ],
+          "openDay": "20261216",
+          "openDayStr": "上线8天",
+          "daysOnline": 8,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1543705",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01SJ4LNzIdQJH1wqmG_!!6000000003144-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 3,
+          "mediaId": "1616543",
+          "name": "心诉",
+          "sharePct": 9.917098964806092,
+          "vvCnt": 20854023,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "2085.4"
+          },
+          "shownValue": "9.92",
+          "platforms": "爱奇艺独播",
+          "platformCode": "iqiyi",
+          "genres": [
+            "犯罪",
+            "悬疑"
+          ],
+          "openDay": "20261218",
+          "openDayStr": "上线6天",
+          "daysOnline": 6,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1616543",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN01wRlQzu86rnC1wqmG_!!6000000000521-2-alipicbeacon.png",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 4,
+          "mediaId": "1584458",
+          "name": "此刻的生活",
+          "sharePct": 5.963178224033952,
+          "vvCnt": 12539580,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "1253.9"
+          },
+          "shownValue": "5.96",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "家庭",
+            "剧情"
+          ],
+          "openDay": "20261203",
+          "openDayStr": "上线21天",
+          "daysOnline": 21,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1584458",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01F8p2VGPAzCI1wqmG_!!6000000000407-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 5,
+          "mediaId": "1508466",
+          "name": "隐瞒之事",
+          "sharePct": 5.584081108075891,
+          "vvCnt": 11745038,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "1174.5"
+          },
+          "shownValue": "5.58",
+          "platforms": "优酷独播",
+          "platformCode": "youku",
+          "genres": [
+            "犯罪",
+            "悬疑"
+          ],
+          "openDay": "20261217",
+          "openDayStr": "上线7天",
+          "daysOnline": 7,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1508466",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01o8nHBLZCRLH1wqmG_!!6000000003184-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 6,
+          "mediaId": "1583740",
+          "name": "古乐风华录",
+          "sharePct": 3.6013457679623393,
+          "vvCnt": 7573036,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "757.3"
+          },
+          "shownValue": "3.60",
+          "platforms": "多平台",
+          "platformCode": "tencent,mango",
+          "genres": [
+            "奇幻",
+            "古装",
+            "爱情"
+          ],
+          "openDay": "20261129",
+          "openDayStr": "上线25天",
+          "daysOnline": 25,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1583740",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN01VbTist5kSMB1wqmG_!!6000000007223-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 7,
+          "mediaId": "1391236",
+          "name": "广州风云",
+          "sharePct": 3.20371352765468,
+          "vvCnt": 6736881,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "673.6"
+          },
+          "shownValue": "3.20",
+          "platforms": "爱奇艺独播",
+          "platformCode": "iqiyi",
+          "genres": [
+            "古装",
+            "剧情"
+          ],
+          "openDay": "20261216",
+          "openDayStr": "上线8天",
+          "daysOnline": 8,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1391236",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01o2lZ8N1rZSbCQoDjs_!!6000000005645-0-alipicbeacon.jpg",
+          "apiRankChange": 1
+        },
+        {
+          "rank": 8,
+          "mediaId": "1394197",
+          "name": "两京十五日",
+          "sharePct": 2.818371837843941,
+          "vvCnt": 5926571,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "592.6"
+          },
+          "shownValue": "2.82",
+          "platforms": "爱奇艺独播",
+          "platformCode": "iqiyi",
+          "genres": [
+            "古装",
+            "剧情"
+          ],
+          "openDay": "20261120",
+          "openDayStr": "上线34天",
+          "daysOnline": 34,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1394197",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN010fpu9cbqB4L1wqmG_!!6000000001519-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 9,
+          "mediaId": "1525892",
+          "name": "火场追凶",
+          "sharePct": 2.4980630504188834,
+          "vvCnt": 5254194,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "525.4"
+          },
+          "shownValue": "2.50",
+          "platforms": "优酷独播",
+          "platformCode": "youku",
+          "genres": [
+            "犯罪",
+            "悬疑"
+          ],
+          "openDay": "20261211",
+          "openDayStr": "上线13天",
+          "daysOnline": 13,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1525892",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01IN0yWk1QO1G4sBSVr_!!6000000001965-0-alipicbeacon.jpg",
+          "apiRankChange": 2
+        },
+        {
+          "rank": 10,
+          "mediaId": "1577468",
+          "name": "疾风劲草",
+          "sharePct": 2.3297809278644603,
+          "vvCnt": 4900245,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "490.0"
+          },
+          "shownValue": "2.33",
+          "platforms": "优酷独播",
+          "platformCode": "youku",
+          "genres": [
+            "悬疑",
+            "剧情"
+          ],
+          "openDay": "20261204",
+          "openDayStr": "上线20天",
+          "daysOnline": 20,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1577468",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01UQjYM7Xtu2D1wqmG_!!6000000004931-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 11,
+          "mediaId": "1618188",
+          "name": "胜意昭华",
+          "sharePct": 2.291322887859809,
+          "vvCnt": 4806987,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "480.6"
+          },
+          "shownValue": "2.29",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "爱情",
+            "古装"
+          ],
+          "openDay": "20261210",
+          "openDayStr": "上线14天",
+          "daysOnline": 14,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1618188",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01I8mot0C3iuG1wqmG_!!6000000003009-2-alipicbeacon.png",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 12,
+          "mediaId": "1673888",
+          "name": "她的引力",
+          "sharePct": 2.090428572632491,
+          "vvCnt": 4385529,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "438.5"
+          },
+          "shownValue": "2.09",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "都市",
+            "爱情"
+          ],
+          "openDay": "20261221",
+          "openDayStr": "上线3天",
+          "daysOnline": 3,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1673888",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN016jjxoNs7fJH1wqmG_!!6000000004168-2-alipicbeacon.png",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 13,
+          "mediaId": "1456529",
+          "name": "风生水起",
+          "sharePct": 1.66641128128064,
+          "vvCnt": 3504188,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "350.4"
+          },
+          "shownValue": "1.67",
+          "platforms": "多平台",
+          "platformCode": "iqiyi,tencent",
+          "genres": [
+            "警匪",
+            "刑侦"
+          ],
+          "openDay": "20261127",
+          "openDayStr": "上线27天",
+          "daysOnline": 27,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1456529",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01iGK8tkGDFxF1wqmG_!!6000000005320-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 14,
+          "mediaId": "1673998",
+          "name": "她们的罪名",
+          "sharePct": 1.5999034484407628,
+          "vvCnt": 3364333,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "336.4"
+          },
+          "shownValue": "1.60",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "警匪",
+            "刑侦"
+          ],
+          "openDay": "20261219",
+          "openDayStr": "上线5天",
+          "daysOnline": 5,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1673998",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN012bQdi2M9XrJ1wqmG_!!6000000000787-2-alipicbeacon.png",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 15,
+          "mediaId": "1577466",
+          "name": "嫁金钗",
+          "sharePct": 1.5513625399085784,
+          "vvCnt": 3262992,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "326.2"
+          },
+          "shownValue": "1.55",
+          "platforms": "优酷独播",
+          "platformCode": "youku",
+          "genres": [
+            "剧情",
+            "爱情",
+            "古装"
+          ],
+          "openDay": "20261016",
+          "openDayStr": "2026-10",
+          "daysOnline": 69,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1577466",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01fVe186GpPTH1OrVt_!!6000000002696-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 16,
+          "mediaId": "1675500",
+          "name": "八尾",
+          "sharePct": 1.466436487252338,
+          "vvCnt": 3083674,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "308.3"
+          },
+          "shownValue": "1.47",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "奇幻",
+            "爱情"
+          ],
+          "openDay": "20261223",
+          "openDayStr": "今日首播",
+          "daysOnline": 1,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1675500",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01daIJmGOIAJK1wqmG_!!6000000000319-2-alipicbeacon.png",
+          "apiRankChange": null
+        },
+        {
+          "rank": 17,
+          "mediaId": "1577479",
+          "name": "谷雨",
+          "sharePct": 1.3682019440621893,
+          "vvCnt": 2877749,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "287.7"
+          },
+          "shownValue": "1.37",
+          "platforms": "优酷独播",
+          "platformCode": "youku",
+          "genres": [
+            "犯罪",
+            "悬疑"
+          ],
+          "openDay": "20261105",
+          "openDayStr": "上线49天",
+          "daysOnline": 49,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1577479",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN012xzRfrPYwbI1wqmG_!!6000000005388-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 18,
+          "mediaId": "1517916",
+          "name": "多喜一家人",
+          "sharePct": 1.2457016242767347,
+          "vvCnt": 2619505,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "261.9"
+          },
+          "shownValue": "1.25",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "家庭",
+            "剧情"
+          ],
+          "openDay": "20261116",
+          "openDayStr": "上线38天",
+          "daysOnline": 38,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1517916",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01E30UWGTUQTK1wqmG_!!6000000008112-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 19,
+          "mediaId": "1673032",
+          "name": "大事件",
+          "sharePct": 1.125604233089099,
+          "vvCnt": 2366960,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "236.6"
+          },
+          "shownValue": "1.13",
+          "platforms": "爱奇艺独播",
+          "platformCode": "iqiyi",
+          "genres": [
+            "犯罪",
+            "刑侦"
+          ],
+          "openDay": "20261214",
+          "openDayStr": "上线10天",
+          "daysOnline": 10,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1673032",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01AJuVPmoxBmC1wqmG_!!6000000003218-2-alipicbeacon.png",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 20,
+          "mediaId": "1470999",
+          "name": "伟大的长征",
+          "sharePct": 1.0732991311890934,
+          "vvCnt": 2256971,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "225.6"
+          },
+          "shownValue": "1.07",
+          "platforms": "多平台",
+          "platformCode": "iqiyi,tencent",
+          "genres": [
+            "历史",
+            "战争",
+            "剧情"
+          ],
+          "openDay": "20261009",
+          "openDayStr": "2026-10",
+          "daysOnline": 76,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1470999",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01OOFGvHQ13AJ1wqmG_!!6000000005948-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 21,
+          "mediaId": "1470468",
+          "name": "不为人知的故事",
+          "sharePct": 1.039616086513658,
+          "vvCnt": 2186632,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "218.6"
+          },
+          "shownValue": "1.04",
+          "platforms": "优酷独播",
+          "platformCode": "youku",
+          "genres": [
+            "爱情",
+            "犯罪"
+          ],
+          "openDay": "20261126",
+          "openDayStr": "上线28天",
+          "daysOnline": 28,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1470468",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01wRmIO4TmwlL1wqmG_!!6000000001796-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 22,
+          "mediaId": "1647359",
+          "name": "同行相轻",
+          "sharePct": 1.0050241601930332,
+          "vvCnt": 2113400,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "211.3"
+          },
+          "shownValue": "1.01",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "都市",
+            "爱情"
+          ],
+          "openDay": "20261215",
+          "openDayStr": "上线9天",
+          "daysOnline": 9,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1647359",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN01Bqg0elQw4vL1wqmG_!!6000000006043-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 23,
+          "mediaId": "1514353",
+          "name": "小城良方",
+          "sharePct": 0.8156498173594237,
+          "vvCnt": 1715177,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "171.5"
+          },
+          "shownValue": "0.82",
+          "platforms": "爱奇艺独播",
+          "platformCode": "iqiyi",
+          "genres": [
+            "医疗",
+            "剧情"
+          ],
+          "openDay": "20261021",
+          "openDayStr": "2026-10",
+          "daysOnline": 64,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1514353",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01A7X2aMtE7YK1wqmG_!!6000000007817-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 24,
+          "mediaId": "1673471",
+          "name": "请再好好活一次",
+          "sharePct": 0.8040949403629393,
+          "vvCnt": 1690879,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "169.0"
+          },
+          "shownValue": "0.80",
+          "platforms": "爱奇艺独播",
+          "platformCode": "iqiyi",
+          "genres": [
+            "科幻",
+            "冒险"
+          ],
+          "openDay": "20261216",
+          "openDayStr": "上线8天",
+          "daysOnline": 8,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1673471",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01erNdzOuoREK1wqmG_!!6000000006696-2-alipicbeacon.png",
+          "apiRankChange": 1
+        },
+        {
+          "rank": 25,
+          "mediaId": "1517894",
+          "name": "兰香如故",
+          "sharePct": 0.7760223624200437,
+          "vvCnt": 1631847,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "163.1"
+          },
+          "shownValue": "0.78",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "爱情",
+            "古装"
+          ],
+          "openDay": "20260911",
+          "openDayStr": "2026-09",
+          "daysOnline": 104,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1517894",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01ybMMCJRT3JK1wqmG_!!6000000000178-0-alipicbeacon.jpg",
+          "apiRankChange": 1
+        },
+        {
+          "rank": 26,
+          "mediaId": "1659075",
+          "name": "你好，我是警察",
+          "sharePct": 0.7348227442017776,
+          "vvCnt": 1545211,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "154.5"
+          },
+          "shownValue": "0.73",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "青春",
+            "喜剧",
+            "剧情"
+          ],
+          "openDay": "20261203",
+          "openDayStr": "上线21天",
+          "daysOnline": 21,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1659075",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01Kzvu2ZVvj1I1wqmG_!!6000000006465-0-alipicbeacon.jpg",
+          "apiRankChange": -2
+        },
+        {
+          "rank": 27,
+          "mediaId": "1670702",
+          "name": "风景这边独好",
+          "sharePct": 0.7090542931626916,
+          "vvCnt": 1491359,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "149.1"
+          },
+          "shownValue": "0.71",
+          "platforms": "多平台",
+          "platformCode": "youku,iqiyi,tencent,mango",
+          "genres": [
+            "历史"
+          ],
+          "openDay": "20261212",
+          "openDayStr": "上线12天",
+          "daysOnline": 12,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1670702",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN01kxEA2NABvdJ1wqmG_!!6000000007236-0-alipicbeacon.jpg",
+          "apiRankChange": -5
+        },
+        {
+          "rank": 28,
+          "mediaId": "1550572",
+          "name": "早春晴朗",
+          "sharePct": 0.7000803306335851,
+          "vvCnt": 1472484,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "147.2"
+          },
+          "shownValue": "0.70",
+          "platforms": "优酷独播",
+          "platformCode": "youku",
+          "genres": [
+            "爱情",
+            "都市"
+          ],
+          "openDay": "20260826",
+          "openDayStr": "2026-08",
+          "daysOnline": 120,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1550572",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01Gl3T0gcd0HH1wqmG_!!6000000007324-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 29,
+          "mediaId": "1547038",
+          "name": "玉簟秋",
+          "sharePct": 0.6364279590512051,
+          "vvCnt": 1338303,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "133.8"
+          },
+          "shownValue": "0.64",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "民国",
+            "爱情"
+          ],
+          "openDay": "20261012",
+          "openDayStr": "2026-10",
+          "daysOnline": 73,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1547038",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN019wMM168sknK1wqmG_!!6000000007734-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 30,
+          "mediaId": "1673831",
+          "name": "法医罪影",
+          "sharePct": 0.6272912460816826,
+          "vvCnt": 1319090,
+          "vvCntWithUnit": {
+            "unit": "万",
+            "value": "131.9"
+          },
+          "shownValue": "0.63",
+          "platforms": "爱奇艺独播",
+          "platformCode": "iqiyi",
+          "genres": [
+            "悬疑",
+            "刑侦"
+          ],
+          "openDay": "20261219",
+          "openDayStr": "上线5天",
+          "daysOnline": 5,
+          "updatedAt": "2026-12-24 06:52:40",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1673831",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01qQ2ZPHWhvnD1wqmG_!!6000000002630-2-alipicbeacon.png",
+          "apiRankChange": -1
+        }
+      ]
+    },
+    "variety": {
+      "key": "variety",
+      "label": "综艺",
+      "note": "综艺（全网：综艺+网综）",
+      "reportDate": "2026-12-23",
+      "request": {
+        "configCode": "2",
+        "typeCode": "34",
+        "platformCode": "beaconmarketshare",
+        "showDate": "20261223",
+        "dateType": "0",
+        "isLoop": false
+      },
+      "titleInfo": {
+        "leftTitleName1": "排名",
+        "columnName1": "正片播放市占率",
+        "leftTitleName2": "节目",
+        "title": "全网正片播放市占率"
+      },
+      "tips": "为帮助行业对网播节目表现做有效衡量，灯塔尝试对网播指标体系做如下升级：\n\n拆分“播放表现”与“舆情表现”，分别衡量节目的正片播放与舆情热度\n\n针对播放表现，设指标“全网正片播放指数及市占率”\n  1.全网正片播放指数，真实反映节目正片的有效播放数据，排除预告片、花絮、特辑、多平台等干扰，最大程度去除异常播放\n  2.某综艺 全网正片播放市占率 = 该综艺播放指数 / 所有综艺播放指数大盘 \n  3.日/周/月/年榜“播放市占”计算周期不同，计算逻辑相同\n  4.播放指数含OTT渠道播放表现\n\n针对舆情表现，设指标“舆情热度”， 通过搜索指数、社交指数等综合计算所得。历史数据会根据因子数据的调整做动态校准。\n\n",
+      "tabList": [
+        {
+          "name": "播放市占",
+          "selected": 1,
+          "type": "2"
+        },
+        {
+          "name": "舆情热度",
+          "selected": 0,
+          "type": "3"
+        }
+      ],
+      "calendar": {
+        "showDate": "20261223",
+        "startDate": "20190415",
+        "endDate": "20261227",
+        "defaultDateType": "0"
+      },
+      "market": null,
+      "capturedAt": "2026-12-27T05:30:23.504Z",
+      "rows": [
+        {
+          "rank": 1,
+          "mediaId": "1650961",
+          "name": "后会友期",
+          "sharePct": 14.377546784043801,
+          "vvCnt": 3342,
+          "vvCntWithUnit": null,
+          "shownValue": "14.38",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀",
+            "旅游"
+          ],
+          "openDay": "20261022",
+          "openDayStr": "2026-10",
+          "daysOnline": 63,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1650961",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01Iee4ymz1qJE1wqmG_!!6000000003082-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 2,
+          "mediaId": "1647196",
+          "name": "现在就出发 第四季",
+          "sharePct": 13.987520138632084,
+          "vvCnt": 3252,
+          "vvCntWithUnit": null,
+          "shownValue": "13.99",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "真人秀",
+            "旅游"
+          ],
+          "openDay": "20261010",
+          "openDayStr": "2026-10",
+          "daysOnline": 75,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1647196",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01neQgpM1kwdcXAacSN_!!6000000004748-0-alipicbeacon.jpg",
+          "apiRankChange": 1
+        },
+        {
+          "rank": 3,
+          "mediaId": "1670490",
+          "name": "五哈 特别篇",
+          "sharePct": 11.643084298394337,
+          "vvCnt": 2706,
+          "vvCntWithUnit": null,
+          "shownValue": "11.64",
+          "platforms": "多平台",
+          "platformCode": "iqiyi,tencent",
+          "genres": [
+            "真人秀"
+          ],
+          "openDay": "20261206",
+          "openDayStr": "上线18天",
+          "daysOnline": 18,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1670490",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01CtfUcPNoZHE1wqmG_!!6000000004242-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 4,
+          "mediaId": "1670703",
+          "name": "喜人奇妙夜 第三季",
+          "sharePct": 10.631626804958241,
+          "vvCnt": 2471,
+          "vvCntWithUnit": null,
+          "shownValue": "10.63",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "真人秀",
+            "搞笑"
+          ],
+          "openDay": "20261211",
+          "openDayStr": "上线13天",
+          "daysOnline": 13,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1670703",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN01WAbfD9pAPzH1wqmG_!!6000000006964-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 5,
+          "mediaId": "1609032",
+          "name": "偏爱之恋 第二季",
+          "sharePct": 6.517588384066145,
+          "vvCnt": 1515,
+          "vvCntWithUnit": null,
+          "shownValue": "6.52",
+          "platforms": "优酷独播",
+          "platformCode": "youku",
+          "genres": [
+            "真人秀",
+            "情感"
+          ],
+          "openDay": "20261020",
+          "openDayStr": "2026-10",
+          "daysOnline": 65,
+          "updatedAt": "2026-12-24 00:02:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1609032",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01nDJ0HPEb02D1wqmG_!!6000000006226-0-alipicbeacon.jpg",
+          "apiRankChange": 3
+        },
+        {
+          "rank": 6,
+          "mediaId": "1658178",
+          "name": "奔跑吧·大湾区篇",
+          "sharePct": 3.990492489537545,
+          "vvCnt": 927,
+          "vvCntWithUnit": null,
+          "shownValue": "3.99",
+          "platforms": "多平台",
+          "platformCode": "youku,iqiyi,tencent",
+          "genres": [
+            "真人秀",
+            "游戏"
+          ],
+          "openDay": "20261121",
+          "openDayStr": "上线33天",
+          "daysOnline": 33,
+          "updatedAt": "2026-12-24 00:02:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1658178",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN01tpLIEtkTTCG1wqmG_!!6000000004396-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 7,
+          "mediaId": "1584217",
+          "name": "爱的修学旅行 第二季",
+          "sharePct": 3.9332938947412988,
+          "vvCnt": 914,
+          "vvCntWithUnit": null,
+          "shownValue": "3.93",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀",
+            "情感"
+          ],
+          "openDay": "20261021",
+          "openDayStr": "2026-10",
+          "daysOnline": 64,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1584217",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01WeMi5wxBIiF1wqmG_!!6000000000716-0-alipicbeacon.jpg",
+          "apiRankChange": 7
+        },
+        {
+          "rank": 8,
+          "mediaId": "1661639",
+          "name": "日落时分说爱你 第二季",
+          "sharePct": 3.6006147816761427,
+          "vvCnt": 837,
+          "vvCntWithUnit": null,
+          "shownValue": "3.60",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "真人秀",
+            "情感"
+          ],
+          "openDay": "20261116",
+          "openDayStr": "上线38天",
+          "daysOnline": 38,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1661639",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01DBftwXYu75E1wqmG_!!6000000003895-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 9,
+          "mediaId": "1591980",
+          "name": "你好，星期六 2026",
+          "sharePct": 3.01638443319233,
+          "vvCnt": 701,
+          "vvCntWithUnit": null,
+          "shownValue": "3.02",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀"
+          ],
+          "openDay": "20260103",
+          "openDayStr": "2026-01",
+          "daysOnline": 355,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1591980",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN016Laoew1nm3KUbsM6z_!!6000000005131-0-alipicbeacon.jpg",
+          "apiRankChange": -3
+        },
+        {
+          "rank": 10,
+          "mediaId": "1606481",
+          "name": "宇宙闪烁请注意第2季",
+          "sharePct": 2.57357814830938,
+          "vvCnt": 598,
+          "vvCntWithUnit": null,
+          "shownValue": "2.57",
+          "platforms": "爱奇艺独播",
+          "platformCode": "iqiyi",
+          "genres": [
+            "真人秀",
+            "游戏"
+          ],
+          "openDay": "20261212",
+          "openDayStr": "上线12天",
+          "daysOnline": 12,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1606481",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01I2q0HgoHT1F3ebAO_!!6000000004662-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 11,
+          "mediaId": "1583634",
+          "name": "声生不息·天涯共此时",
+          "sharePct": 1.901123411822404,
+          "vvCnt": 442,
+          "vvCntWithUnit": null,
+          "shownValue": "1.90",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀",
+            "音乐"
+          ],
+          "openDay": "20261120",
+          "openDayStr": "上线34天",
+          "daysOnline": 34,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1583634",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01pPwKjnt20HD1wqmG_!!6000000006457-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 12,
+          "mediaId": "1674350",
+          "name": "旷野地图加载中",
+          "sharePct": 1.7628622202538395,
+          "vvCnt": 409,
+          "vvCntWithUnit": null,
+          "shownValue": "1.76",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀",
+            "旅游"
+          ],
+          "openDay": "20261219",
+          "openDayStr": "上线5天",
+          "daysOnline": 5,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1674350",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01jgTn9NEF1EG1wqmG_!!6000000005319-0-alipicbeacon.jpg",
+          "apiRankChange": -2
+        },
+        {
+          "rank": 13,
+          "mediaId": "1673290",
+          "name": "老有意思群友会",
+          "sharePct": 1.5610348614863667,
+          "vvCnt": 362,
+          "vvCntWithUnit": null,
+          "shownValue": "1.56",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀"
+          ],
+          "openDay": "20261216",
+          "openDayStr": "上线8天",
+          "daysOnline": 8,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1673290",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01olQYpd59wvC1wqmG_!!6000000008132-0-alipicbeacon.jpg",
+          "apiRankChange": 99
+        },
+        {
+          "rank": 14,
+          "mediaId": "1637471",
+          "name": "背后2",
+          "sharePct": 1.548110349874972,
+          "vvCnt": 359,
+          "vvCntWithUnit": null,
+          "shownValue": "1.55",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "访谈"
+          ],
+          "openDay": "20260905",
+          "openDayStr": "2026-09",
+          "daysOnline": 110,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1637471",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01CUFWiqmlHIL1wqmG_!!6000000005956-0-alipicbeacon.jpg",
+          "apiRankChange": 5
+        },
+        {
+          "rank": 15,
+          "mediaId": "1670289",
+          "name": "先出发再说",
+          "sharePct": 1.4130855366608372,
+          "vvCnt": 328,
+          "vvCntWithUnit": null,
+          "shownValue": "1.41",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀",
+            "旅游"
+          ],
+          "openDay": "20261204",
+          "openDayStr": "上线20天",
+          "daysOnline": 20,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1670289",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN019xPmrQQmSrJ1wqmG_!!6000000004634-0-alipicbeacon.jpg",
+          "apiRankChange": -3
+        },
+        {
+          "rank": 16,
+          "mediaId": "1649620",
+          "name": "音乐缘计划 第三季",
+          "sharePct": 1.3331484614328708,
+          "vvCnt": 309,
+          "vvCntWithUnit": null,
+          "shownValue": "1.33",
+          "platforms": "爱奇艺独播",
+          "platformCode": "iqiyi",
+          "genres": [
+            "真人秀",
+            "音乐"
+          ],
+          "openDay": "20261106",
+          "openDayStr": "上线48天",
+          "daysOnline": 48,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1649620",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01UoAP1nnXigE1wqmG_!!6000000006228-0-alipicbeacon.jpg",
+          "apiRankChange": -3
+        },
+        {
+          "rank": 17,
+          "mediaId": "1602624",
+          "name": "哈哈哈哈哈 第六季",
+          "sharePct": 0.9630168271512696,
+          "vvCnt": 223,
+          "vvCntWithUnit": null,
+          "shownValue": "0.96",
+          "platforms": "多平台",
+          "platformCode": "iqiyi,tencent",
+          "genres": [
+            "真人秀"
+          ],
+          "openDay": "20260404",
+          "openDayStr": "2026-04",
+          "daysOnline": 264,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1602624",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN01pTec5D1davZDGl5sJ_!!6000000003753-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 18,
+          "mediaId": "1668184",
+          "name": "好好生活",
+          "sharePct": 0.8952586994102187,
+          "vvCnt": 208,
+          "vvCntWithUnit": null,
+          "shownValue": "0.90",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀",
+            "生活"
+          ],
+          "openDay": "20261128",
+          "openDayStr": "上线26天",
+          "daysOnline": 26,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1668184",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01rEkMcz2swmE1wqmG_!!6000000000081-0-alipicbeacon.jpg",
+          "apiRankChange": -3
+        },
+        {
+          "rank": 19,
+          "mediaId": "1672364",
+          "name": "单程博弈法",
+          "sharePct": 0.876785510568193,
+          "vvCnt": 203,
+          "vvCntWithUnit": null,
+          "shownValue": "0.88",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀",
+            "游戏"
+          ],
+          "openDay": "20261209",
+          "openDayStr": "上线15天",
+          "daysOnline": 15,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1672364",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01l9pz0jD2hNB1wqmG_!!6000000004950-0-alipicbeacon.jpg",
+          "apiRankChange": 11
+        },
+        {
+          "rank": 20,
+          "mediaId": "1630269",
+          "name": "披荆斩棘 2026",
+          "sharePct": 0.7565123661155849,
+          "vvCnt": 175,
+          "vvCntWithUnit": null,
+          "shownValue": "0.76",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀",
+            "音乐"
+          ],
+          "openDay": "20260815",
+          "openDayStr": "2026-08",
+          "daysOnline": 131,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1630269",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01GrIRSIIU4CG1wqmG_!!6000000003863-2-alipicbeacon.png",
+          "apiRankChange": 2
+        },
+        {
+          "rank": 21,
+          "mediaId": "1600891",
+          "name": "奔跑吧 第十季",
+          "sharePct": 0.6691216976584878,
+          "vvCnt": 155,
+          "vvCntWithUnit": null,
+          "shownValue": "0.67",
+          "platforms": "多平台",
+          "platformCode": "youku,iqiyi,tencent",
+          "genres": [
+            "真人秀",
+            "游戏"
+          ],
+          "openDay": "20260424",
+          "openDayStr": "2026-04",
+          "daysOnline": 244,
+          "updatedAt": "2026-12-24 00:02:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1600891",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01cJVSR826dmtsk38ZB_!!6000000007685-0-alipicbeacon.jpg",
+          "apiRankChange": -4
+        },
+        {
+          "rank": 22,
+          "mediaId": "1583476",
+          "name": "地球超新鲜 第二季",
+          "sharePct": 0.6264250775680715,
+          "vvCnt": 145,
+          "vvCntWithUnit": null,
+          "shownValue": "0.63",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "真人秀",
+            "旅游"
+          ],
+          "openDay": "20260627",
+          "openDayStr": "2026-06",
+          "daysOnline": 180,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1583476",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01FdIDwi1LC2w91j3FB_!!6000000001262-0-alipicbeacon.jpg",
+          "apiRankChange": -4
+        },
+        {
+          "rank": 23,
+          "mediaId": "1613511",
+          "name": "当家爸爸的聚会 第二季",
+          "sharePct": 0.5897244210180029,
+          "vvCnt": 137,
+          "vvCntWithUnit": null,
+          "shownValue": "0.59",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀",
+            "亲子"
+          ],
+          "openDay": "20261018",
+          "openDayStr": "2026-10",
+          "daysOnline": 67,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1613511",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN013QewSkk6f1J1wqmG_!!6000000005602-0-alipicbeacon.jpg",
+          "apiRankChange": 1
+        },
+        {
+          "rank": 24,
+          "mediaId": "1621162",
+          "name": "花儿与少年2026",
+          "sharePct": 0.5738043511568721,
+          "vvCnt": 133,
+          "vvCntWithUnit": null,
+          "shownValue": "0.57",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀",
+            "旅游"
+          ],
+          "openDay": "20260910",
+          "openDayStr": "2026-09",
+          "daysOnline": 105,
+          "updatedAt": "2026-12-23 23:55:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1621162",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN01LwWWa82wAOH1wqmG_!!6000000005316-0-alipicbeacon.jpg",
+          "apiRankChange": -1
+        },
+        {
+          "rank": 25,
+          "mediaId": "1610852",
+          "name": "开始推理吧 第四季",
+          "sharePct": 0.5682941778456481,
+          "vvCnt": 132,
+          "vvCntWithUnit": null,
+          "shownValue": "0.57",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "真人秀",
+            "游戏"
+          ],
+          "openDay": "20260527",
+          "openDayStr": "2026-05",
+          "daysOnline": 211,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1610852",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN010QfhJG1Cq31nY98Uy_!!6000000000131-0-alipicbeacon.jpg",
+          "apiRankChange": -4
+        },
+        {
+          "rank": 26,
+          "mediaId": "1584213",
+          "name": "名侦探学院 第十季",
+          "sharePct": 0.5619873354067437,
+          "vvCnt": 130,
+          "vvCntWithUnit": null,
+          "shownValue": "0.56",
+          "platforms": "芒果TV独播",
+          "platformCode": "mango",
+          "genres": [
+            "真人秀",
+            "益智"
+          ],
+          "openDay": "20261114",
+          "openDayStr": "上线40天",
+          "daysOnline": 40,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1584213",
+          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01uoJ0Xz1q4wt6aLSJc_!!6000000005443-0-alipicbeacon.jpg",
+          "apiRankChange": -6
+        },
+        {
+          "rank": 27,
+          "mediaId": "1614279",
+          "name": "天赐的声音 第七季",
+          "sharePct": 0.4463625259257988,
+          "vvCnt": 103,
+          "vvCntWithUnit": null,
+          "shownValue": "0.45",
+          "platforms": "多平台",
+          "platformCode": "youku,iqiyi,tencent,bilibili",
+          "genres": [
+            "真人秀",
+            "音乐"
+          ],
+          "openDay": "20260612",
+          "openDayStr": "2026-06",
+          "daysOnline": 195,
+          "updatedAt": "2026-12-24 00:02:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1614279",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01ibxLJ01M8fg9d16Yh_!!6000000001390-0-alipicbeacon.jpg",
+          "apiRankChange": -2
+        },
+        {
+          "rank": 28,
+          "mediaId": "1627485",
+          "name": "心动的信号 第九季",
+          "sharePct": 0.41740880049611306,
+          "vvCnt": 97,
+          "vvCntWithUnit": null,
+          "shownValue": "0.42",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "真人秀",
+            "情感"
+          ],
+          "openDay": "20260803",
+          "openDayStr": "2026-08",
+          "daysOnline": 143,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1627485",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01PH0hfhY6jND1wqmG_!!6000000000415-0-alipicbeacon.jpg",
+          "apiRankChange": -2
+        },
+        {
+          "rank": 29,
+          "mediaId": "1589446",
+          "name": "这是我的西游 第二季",
+          "sharePct": 0.3940400130306492,
+          "vvCnt": 91,
+          "vvCntWithUnit": null,
+          "shownValue": "0.39",
+          "platforms": "优酷独播",
+          "platformCode": "youku",
+          "genres": [
+            "真人秀",
+            "游戏",
+            "旅游"
+          ],
+          "openDay": "20260529",
+          "openDayStr": "2026-05",
+          "daysOnline": 209,
+          "updatedAt": "2026-12-24 00:02:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1589446",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN01kytPp61fei4wQssTJ_!!6000000004032-0-alipicbeacon.jpg",
+          "apiRankChange": 0
+        },
+        {
+          "rank": 30,
+          "mediaId": "1612425",
+          "name": "半熟恋人 第五季",
+          "sharePct": 0.3843624582463089,
+          "vvCnt": 89,
+          "vvCntWithUnit": null,
+          "shownValue": "0.38",
+          "platforms": "腾讯视频独播",
+          "platformCode": "tencent",
+          "genres": [
+            "真人秀",
+            "情感"
+          ],
+          "openDay": "20260601",
+          "openDayStr": "2026-06",
+          "daysOnline": 206,
+          "updatedAt": "2026-12-23 23:56:20",
+          "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1612425",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01MSm27k1bGCQC6Tdx1_!!6000000003437-0-alipicbeacon.jpg",
+          "apiRankChange": -2
+        }
+      ]
+    }
+  },
+  "stats": {
+    "drama": {
+      "top1": {
+        "name": "云初令",
+        "sharePct": 11.19,
+        "vvCnt": 23532813,
+        "vvCntWithUnit": {
+          "unit": "万",
+          "value": "2353.2"
+        }
+      },
+      "cr3": 31.68,
+      "cr5": 43.23,
+      "cr10": 57.68,
+      "cr30": 81,
+      "leadOver2Pp": 0.62,
+      "previousCr3": 30.18,
+      "previousCr5": 42.72,
+      "previousCr10": 57.52,
+      "platformCodes": {
+        "爱奇艺": 11,
+        "腾讯视频": 9,
+        "芒果TV": 8,
+        "优酷": 8
+      },
+      "exclusive": 26,
+      "multip": 4,
+      "genreTop": [
+        [
+          "爱情",
+          11
+        ],
+        [
+          "剧情",
+          10
+        ],
+        [
+          "古装",
+          8
+        ],
+        [
+          "犯罪",
+          6
+        ],
+        [
+          "悬疑",
+          6
+        ],
+        [
+          "刑侦",
+          4
+        ],
+        [
+          "都市",
+          3
+        ],
+        [
+          "奇幻",
+          3
+        ]
+      ],
+      "medianDaysOnline": 20,
+      "fresh7": 6,
+      "old30": 9,
+      "risers": [
+        {
+          "mediaId": "1525892",
+          "name": "火场追凶",
+          "rank": 9,
+          "prevRank": 11,
+          "rankDelta": 2,
+          "sharePct": 2.5,
+          "shareDeltaPp": 0.14,
+          "vvDeltaPct": 7.44
+        },
+        {
+          "mediaId": "1391236",
+          "name": "广州风云",
+          "rank": 7,
+          "prevRank": 8,
+          "rankDelta": 1,
+          "sharePct": 3.2,
+          "shareDeltaPp": 0.13,
+          "vvDeltaPct": 5.89
+        },
+        {
+          "mediaId": "1517894",
+          "name": "兰香如故",
+          "rank": 25,
+          "prevRank": 26,
+          "rankDelta": 1,
+          "sharePct": 0.78,
+          "shareDeltaPp": 0.02,
+          "vvDeltaPct": 3.65
+        },
+        {
+          "mediaId": "1673471",
+          "name": "请再好好活一次",
+          "rank": 24,
+          "prevRank": 25,
+          "rankDelta": 1,
+          "sharePct": 0.8,
+          "shareDeltaPp": 0.01,
+          "vvDeltaPct": 2.51
+        }
+      ],
+      "fallers": [
+        {
+          "mediaId": "1670702",
+          "name": "风景这边独好",
+          "rank": 27,
+          "prevRank": 22,
+          "rankDelta": -5,
+          "sharePct": 0.71,
+          "shareDeltaPp": -0.3,
+          "vvDeltaPct": -29
+        },
+        {
+          "mediaId": "1659075",
+          "name": "你好，我是警察",
+          "rank": 26,
+          "prevRank": 24,
+          "rankDelta": -2,
+          "sharePct": 0.73,
+          "shareDeltaPp": -0.08,
+          "vvDeltaPct": -8.3
+        },
+        {
+          "mediaId": "1394197",
+          "name": "两京十五日",
+          "rank": 8,
+          "prevRank": 7,
+          "rankDelta": -1,
+          "sharePct": 2.82,
+          "shareDeltaPp": -0.29,
+          "vvDeltaPct": -8
+        },
+        {
+          "mediaId": "1577468",
+          "name": "疾风劲草",
+          "rank": 10,
+          "prevRank": 9,
+          "rankDelta": -1,
+          "sharePct": 2.33,
+          "shareDeltaPp": -0.19,
+          "vvDeltaPct": -6.16
+        },
+        {
+          "mediaId": "1618188",
+          "name": "胜意昭华",
+          "rank": 11,
+          "prevRank": 10,
+          "rankDelta": -1,
+          "sharePct": 2.29,
+          "shareDeltaPp": -0.13,
+          "vvDeltaPct": -3.97
+        }
+      ],
+      "absentFromPrevTop30": [
+        {
+          "mediaId": "1675500",
+          "name": "八尾",
+          "rank": 16,
+          "prevRank": null,
+          "rankDelta": null,
+          "sharePct": 1.47,
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
+        }
+      ],
+      "changes": [
+        {
+          "mediaId": "1540783",
+          "name": "云初令",
+          "rank": 1,
+          "prevRank": 1,
+          "rankDelta": 0,
+          "sharePct": 11.19,
+          "shareDeltaPp": -0.59,
+          "vvDeltaPct": -3.55
+        },
+        {
+          "mediaId": "1543705",
+          "name": "新聊斋",
+          "rank": 2,
+          "prevRank": 2,
+          "rankDelta": 0,
+          "sharePct": 10.57,
+          "shareDeltaPp": 0.79,
+          "vvDeltaPct": 9.7
+        },
+        {
+          "mediaId": "1616543",
+          "name": "心诉",
+          "rank": 3,
+          "prevRank": 3,
+          "rankDelta": 0,
+          "sharePct": 9.92,
+          "shareDeltaPp": 1.3,
+          "vvDeltaPct": 16.8
+        },
+        {
+          "mediaId": "1584458",
+          "name": "此刻的生活",
+          "rank": 4,
+          "prevRank": 4,
+          "rankDelta": 0,
+          "sharePct": 5.96,
+          "shareDeltaPp": -1.25,
+          "vvDeltaPct": -16.06
+        },
+        {
+          "mediaId": "1508466",
+          "name": "隐瞒之事",
+          "rank": 5,
+          "prevRank": 5,
+          "rankDelta": 0,
+          "sharePct": 5.58,
+          "shareDeltaPp": 0.26,
+          "vvDeltaPct": 6.5
+        },
+        {
+          "mediaId": "1583740",
+          "name": "古乐风华录",
+          "rank": 6,
+          "prevRank": 6,
+          "rankDelta": 0,
+          "sharePct": 3.6,
+          "shareDeltaPp": -0.09,
+          "vvDeltaPct": -0.82
+        },
+        {
+          "mediaId": "1391236",
+          "name": "广州风云",
+          "rank": 7,
+          "prevRank": 8,
+          "rankDelta": 1,
+          "sharePct": 3.2,
+          "shareDeltaPp": 0.13,
+          "vvDeltaPct": 5.89
+        },
+        {
+          "mediaId": "1394197",
+          "name": "两京十五日",
+          "rank": 8,
+          "prevRank": 7,
+          "rankDelta": -1,
+          "sharePct": 2.82,
+          "shareDeltaPp": -0.29,
+          "vvDeltaPct": -8
+        },
+        {
+          "mediaId": "1525892",
+          "name": "火场追凶",
+          "rank": 9,
+          "prevRank": 11,
+          "rankDelta": 2,
+          "sharePct": 2.5,
+          "shareDeltaPp": 0.14,
+          "vvDeltaPct": 7.44
+        },
+        {
+          "mediaId": "1577468",
+          "name": "疾风劲草",
+          "rank": 10,
+          "prevRank": 9,
+          "rankDelta": -1,
+          "sharePct": 2.33,
+          "shareDeltaPp": -0.19,
+          "vvDeltaPct": -6.16
+        },
+        {
+          "mediaId": "1618188",
+          "name": "胜意昭华",
+          "rank": 11,
+          "prevRank": 10,
+          "rankDelta": -1,
+          "sharePct": 2.29,
+          "shareDeltaPp": -0.13,
+          "vvDeltaPct": -3.97
+        },
+        {
+          "mediaId": "1673888",
+          "name": "她的引力",
+          "rank": 12,
+          "prevRank": 12,
+          "rankDelta": 0,
+          "sharePct": 2.09,
+          "shareDeltaPp": 0.28,
+          "vvDeltaPct": 17.15
+        },
+        {
+          "mediaId": "1456529",
+          "name": "风生水起",
+          "rank": 13,
+          "prevRank": 13,
+          "rankDelta": 0,
+          "sharePct": 1.67,
+          "shareDeltaPp": -0.09,
+          "vvDeltaPct": -3.63
+        },
+        {
+          "mediaId": "1673998",
+          "name": "她们的罪名",
+          "rank": 14,
+          "prevRank": 14,
+          "rankDelta": 0,
+          "sharePct": 1.6,
+          "shareDeltaPp": -0.01,
+          "vvDeltaPct": 0.86
+        },
+        {
+          "mediaId": "1577466",
+          "name": "嫁金钗",
+          "rank": 15,
+          "prevRank": 15,
+          "rankDelta": 0,
+          "sharePct": 1.55,
+          "shareDeltaPp": 0,
+          "vvDeltaPct": 1.81
+        },
+        {
+          "mediaId": "1675500",
+          "name": "八尾",
+          "rank": 16,
+          "prevRank": null,
+          "rankDelta": null,
+          "sharePct": 1.47,
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1577479",
+          "name": "谷雨",
+          "rank": 17,
+          "prevRank": 16,
+          "rankDelta": -1,
+          "sharePct": 1.37,
+          "shareDeltaPp": -0.03,
+          "vvDeltaPct": -0.74
+        },
+        {
+          "mediaId": "1517916",
+          "name": "多喜一家人",
+          "rank": 18,
+          "prevRank": 17,
+          "rankDelta": -1,
+          "sharePct": 1.25,
+          "shareDeltaPp": -0.12,
+          "vvDeltaPct": -7.22
+        },
+        {
+          "mediaId": "1673032",
+          "name": "大事件",
+          "rank": 19,
+          "prevRank": 18,
+          "rankDelta": -1,
+          "sharePct": 1.13,
+          "shareDeltaPp": -0.12,
+          "vvDeltaPct": -8.6
+        },
+        {
+          "mediaId": "1470999",
+          "name": "伟大的长征",
+          "rank": 20,
+          "prevRank": 19,
+          "rankDelta": -1,
+          "sharePct": 1.07,
+          "shareDeltaPp": -0.06,
+          "vvDeltaPct": -4.25
+        },
+        {
+          "mediaId": "1470468",
+          "name": "不为人知的故事",
+          "rank": 21,
+          "prevRank": 20,
+          "rankDelta": -1,
+          "sharePct": 1.04,
+          "shareDeltaPp": -0.05,
+          "vvDeltaPct": -3.17
+        },
+        {
+          "mediaId": "1647359",
+          "name": "同行相轻",
+          "rank": 22,
+          "prevRank": 21,
+          "rankDelta": -1,
+          "sharePct": 1.01,
+          "shareDeltaPp": -0.08,
+          "vvDeltaPct": -6.33
+        },
+        {
+          "mediaId": "1514353",
+          "name": "小城良方",
+          "rank": 23,
+          "prevRank": 23,
+          "rankDelta": 0,
+          "sharePct": 0.82,
+          "shareDeltaPp": -0.05,
+          "vvDeltaPct": -4.06
+        },
+        {
+          "mediaId": "1673471",
+          "name": "请再好好活一次",
+          "rank": 24,
+          "prevRank": 25,
+          "rankDelta": 1,
+          "sharePct": 0.8,
+          "shareDeltaPp": 0.01,
+          "vvDeltaPct": 2.51
+        },
+        {
+          "mediaId": "1517894",
+          "name": "兰香如故",
+          "rank": 25,
+          "prevRank": 26,
+          "rankDelta": 1,
+          "sharePct": 0.78,
+          "shareDeltaPp": 0.02,
+          "vvDeltaPct": 3.65
+        },
+        {
+          "mediaId": "1659075",
+          "name": "你好，我是警察",
+          "rank": 26,
+          "prevRank": 24,
+          "rankDelta": -2,
+          "sharePct": 0.73,
+          "shareDeltaPp": -0.08,
+          "vvDeltaPct": -8.3
+        },
+        {
+          "mediaId": "1670702",
+          "name": "风景这边独好",
+          "rank": 27,
+          "prevRank": 22,
+          "rankDelta": -5,
+          "sharePct": 0.71,
+          "shareDeltaPp": -0.3,
+          "vvDeltaPct": -29
+        },
+        {
+          "mediaId": "1550572",
+          "name": "早春晴朗",
+          "rank": 28,
+          "prevRank": 27,
+          "rankDelta": -1,
+          "sharePct": 0.7,
+          "shareDeltaPp": 0.02,
+          "vvDeltaPct": 5.18
+        },
+        {
+          "mediaId": "1547038",
+          "name": "玉簟秋",
+          "rank": 29,
+          "prevRank": 28,
+          "rankDelta": -1,
+          "sharePct": 0.64,
+          "shareDeltaPp": -0.02,
+          "vvDeltaPct": -1.59
+        },
+        {
+          "mediaId": "1673831",
+          "name": "法医罪影",
+          "rank": 30,
+          "prevRank": 29,
+          "rankDelta": -1,
+          "sharePct": 0.63,
+          "shareDeltaPp": -0.03,
+          "vvDeltaPct": -2.49
+        }
+      ]
+    },
+    "variety": {
+      "top1": {
+        "name": "后会友期",
+        "sharePct": 14.38,
+        "vvCnt": 3342,
+        "vvCntWithUnit": null
+      },
+      "cr3": 40.01,
+      "cr5": 57.16,
+      "cr10": 74.27,
+      "cr30": 92.51,
+      "leadOver2Pp": 0.39,
+      "previousCr3": 46.11,
+      "previousCr5": 61.73,
+      "previousCr10": 78.02,
+      "platformCodes": {
+        "芒果TV": 14,
+        "腾讯视频": 12,
+        "爱奇艺": 7,
+        "优酷": 5,
+        "哔哩哔哩": 1
+      },
+      "exclusive": 25,
+      "multip": 5,
+      "genreTop": [
+        [
+          "真人秀",
+          29
+        ],
+        [
+          "旅游",
+          7
+        ],
+        [
+          "游戏",
+          6
+        ],
+        [
+          "情感",
+          5
+        ],
+        [
+          "音乐",
+          4
+        ],
+        [
+          "访谈",
+          1
+        ],
+        [
+          "搞笑",
+          1
+        ],
+        [
+          "亲子",
+          1
+        ]
+      ],
+      "medianDaysOnline": 65,
+      "fresh7": 1,
+      "old30": 22,
+      "risers": [
+        {
+          "mediaId": "1672364",
+          "name": "单程博弈法",
+          "rank": 19,
+          "prevRank": 30,
+          "rankDelta": 11,
+          "sharePct": 0.88,
+          "shareDeltaPp": 0.54,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1584217",
+          "name": "爱的修学旅行 第二季",
+          "rank": 7,
+          "prevRank": 14,
+          "rankDelta": 7,
+          "sharePct": 3.93,
+          "shareDeltaPp": 2.79,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1637471",
+          "name": "背后2",
+          "rank": 14,
+          "prevRank": 19,
+          "rankDelta": 5,
+          "sharePct": 1.55,
+          "shareDeltaPp": 0.98,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1609032",
+          "name": "偏爱之恋 第二季",
+          "rank": 5,
+          "prevRank": 8,
+          "rankDelta": 3,
+          "sharePct": 6.52,
+          "shareDeltaPp": 2.98,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1630269",
+          "name": "披荆斩棘 2026",
+          "rank": 20,
+          "prevRank": 22,
+          "rankDelta": 2,
+          "sharePct": 0.76,
+          "shareDeltaPp": 0.23,
+          "vvDeltaPct": null
+        }
+      ],
+      "fallers": [
+        {
+          "mediaId": "1584213",
+          "name": "名侦探学院 第十季",
+          "rank": 26,
+          "prevRank": 20,
+          "rankDelta": -6,
+          "sharePct": 0.56,
+          "shareDeltaPp": 0.02,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1600891",
+          "name": "奔跑吧 第十季",
+          "rank": 21,
+          "prevRank": 17,
+          "rankDelta": -4,
+          "sharePct": 0.67,
+          "shareDeltaPp": 0.01,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1610852",
+          "name": "开始推理吧 第四季",
+          "rank": 25,
+          "prevRank": 21,
+          "rankDelta": -4,
+          "sharePct": 0.57,
+          "shareDeltaPp": 0.03,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1583476",
+          "name": "地球超新鲜 第二季",
+          "rank": 22,
+          "prevRank": 18,
+          "rankDelta": -4,
+          "sharePct": 0.63,
+          "shareDeltaPp": 0.04,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1591980",
+          "name": "你好，星期六 2026",
+          "rank": 9,
+          "prevRank": 6,
+          "rankDelta": -3,
+          "sharePct": 3.02,
+          "shareDeltaPp": -0.82,
+          "vvDeltaPct": null
+        }
+      ],
+      "absentFromPrevTop30": [
+        {
+          "mediaId": "1673290",
+          "name": "老有意思群友会",
+          "rank": 13,
+          "prevRank": null,
+          "rankDelta": null,
+          "sharePct": 1.56,
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
+        }
+      ],
+      "changes": [
+        {
+          "mediaId": "1650961",
+          "name": "后会友期",
+          "rank": 1,
+          "prevRank": 1,
+          "rankDelta": 0,
+          "sharePct": 14.38,
+          "shareDeltaPp": -2.59,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1647196",
+          "name": "现在就出发 第四季",
+          "rank": 2,
+          "prevRank": 3,
+          "rankDelta": 1,
+          "sharePct": 13.99,
+          "shareDeltaPp": -0.44,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1670490",
+          "name": "五哈 特别篇",
+          "rank": 3,
+          "prevRank": 2,
+          "rankDelta": -1,
+          "sharePct": 11.64,
+          "shareDeltaPp": -3.07,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1670703",
+          "name": "喜人奇妙夜 第三季",
+          "rank": 4,
+          "prevRank": 4,
+          "rankDelta": 0,
+          "sharePct": 10.63,
+          "shareDeltaPp": -0.82,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1609032",
+          "name": "偏爱之恋 第二季",
+          "rank": 5,
+          "prevRank": 8,
+          "rankDelta": 3,
+          "sharePct": 6.52,
+          "shareDeltaPp": 2.98,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1658178",
+          "name": "奔跑吧·大湾区篇",
+          "rank": 6,
+          "prevRank": 5,
+          "rankDelta": -1,
+          "sharePct": 3.99,
+          "shareDeltaPp": -0.18,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1584217",
+          "name": "爱的修学旅行 第二季",
+          "rank": 7,
+          "prevRank": 14,
+          "rankDelta": 7,
+          "sharePct": 3.93,
+          "shareDeltaPp": 2.79,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1661639",
+          "name": "日落时分说爱你 第二季",
+          "rank": 8,
+          "prevRank": 7,
+          "rankDelta": -1,
+          "sharePct": 3.6,
+          "shareDeltaPp": -0.15,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1591980",
+          "name": "你好，星期六 2026",
+          "rank": 9,
+          "prevRank": 6,
+          "rankDelta": -3,
+          "sharePct": 3.02,
+          "shareDeltaPp": -0.82,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1606481",
+          "name": "宇宙闪烁请注意第2季",
+          "rank": 10,
+          "prevRank": 9,
+          "rankDelta": -1,
+          "sharePct": 2.57,
+          "shareDeltaPp": -0.12,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1583634",
+          "name": "声生不息·天涯共此时",
+          "rank": 11,
+          "prevRank": 11,
+          "rankDelta": 0,
+          "sharePct": 1.9,
+          "shareDeltaPp": 0.04,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1674350",
+          "name": "旷野地图加载中",
+          "rank": 12,
+          "prevRank": 10,
+          "rankDelta": -2,
+          "sharePct": 1.76,
+          "shareDeltaPp": -0.71,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1673290",
+          "name": "老有意思群友会",
+          "rank": 13,
+          "prevRank": null,
+          "rankDelta": null,
+          "sharePct": 1.56,
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1637471",
+          "name": "背后2",
+          "rank": 14,
+          "prevRank": 19,
+          "rankDelta": 5,
+          "sharePct": 1.55,
+          "shareDeltaPp": 0.98,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1670289",
+          "name": "先出发再说",
+          "rank": 15,
+          "prevRank": 12,
+          "rankDelta": -3,
+          "sharePct": 1.41,
+          "shareDeltaPp": -0.24,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1649620",
+          "name": "音乐缘计划 第三季",
+          "rank": 16,
+          "prevRank": 13,
+          "rankDelta": -3,
+          "sharePct": 1.33,
+          "shareDeltaPp": -0.09,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1602624",
+          "name": "哈哈哈哈哈 第六季",
+          "rank": 17,
+          "prevRank": 16,
+          "rankDelta": -1,
+          "sharePct": 0.96,
+          "shareDeltaPp": 0.06,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1668184",
+          "name": "好好生活",
+          "rank": 18,
+          "prevRank": 15,
+          "rankDelta": -3,
+          "sharePct": 0.9,
+          "shareDeltaPp": -0.18,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1672364",
+          "name": "单程博弈法",
+          "rank": 19,
+          "prevRank": 30,
+          "rankDelta": 11,
+          "sharePct": 0.88,
+          "shareDeltaPp": 0.54,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1630269",
+          "name": "披荆斩棘 2026",
+          "rank": 20,
+          "prevRank": 22,
+          "rankDelta": 2,
+          "sharePct": 0.76,
+          "shareDeltaPp": 0.23,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1600891",
+          "name": "奔跑吧 第十季",
+          "rank": 21,
+          "prevRank": 17,
+          "rankDelta": -4,
+          "sharePct": 0.67,
+          "shareDeltaPp": 0.01,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1583476",
+          "name": "地球超新鲜 第二季",
+          "rank": 22,
+          "prevRank": 18,
+          "rankDelta": -4,
+          "sharePct": 0.63,
+          "shareDeltaPp": 0.04,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1613511",
+          "name": "当家爸爸的聚会 第二季",
+          "rank": 23,
+          "prevRank": 24,
+          "rankDelta": 1,
+          "sharePct": 0.59,
+          "shareDeltaPp": 0.13,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1621162",
+          "name": "花儿与少年2026",
+          "rank": 24,
+          "prevRank": 23,
+          "rankDelta": -1,
+          "sharePct": 0.57,
+          "shareDeltaPp": 0.08,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1610852",
+          "name": "开始推理吧 第四季",
+          "rank": 25,
+          "prevRank": 21,
+          "rankDelta": -4,
+          "sharePct": 0.57,
+          "shareDeltaPp": 0.03,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1584213",
+          "name": "名侦探学院 第十季",
+          "rank": 26,
+          "prevRank": 20,
+          "rankDelta": -6,
+          "sharePct": 0.56,
+          "shareDeltaPp": 0.02,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1614279",
+          "name": "天赐的声音 第七季",
+          "rank": 27,
+          "prevRank": 25,
+          "rankDelta": -2,
+          "sharePct": 0.45,
+          "shareDeltaPp": 0.01,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1627485",
+          "name": "心动的信号 第九季",
+          "rank": 28,
+          "prevRank": 26,
+          "rankDelta": -2,
+          "sharePct": 0.42,
+          "shareDeltaPp": 0.02,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1589446",
+          "name": "这是我的西游 第二季",
+          "rank": 29,
+          "prevRank": 29,
+          "rankDelta": 0,
+          "sharePct": 0.39,
+          "shareDeltaPp": 0.02,
+          "vvDeltaPct": null
+        },
+        {
+          "mediaId": "1612425",
+          "name": "半熟恋人 第五季",
+          "rank": 30,
+          "prevRank": 28,
+          "rankDelta": -2,
+          "sharePct": 0.38,
+          "shareDeltaPp": 0.01,
+          "vvDeltaPct": null
+        }
+      ]
+    }
+  }
+}
