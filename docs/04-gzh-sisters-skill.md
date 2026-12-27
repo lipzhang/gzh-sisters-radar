@@ -28,7 +28,10 @@ Copy-Item -Recurse .\gzh-sisters-radar\skills\gzh-sisters "$HOME\.dsh\skills\gzh
 - 成稿三问、标题 17–24 字、1800–2500 字、5–8 个 H2。
 - 排版硬规则：无 markdown 表格、中文全角、禁 `「」`、编号空行、图位、金句、REFERENCE。
 - 配图：姐妹功课奶油底 `#F6F0E4`，文生图/编辑向静物封面；ljg 工具分轨。**16:05 用户要求剧综稿可搜相关图**：节目方海报/公开报道截图可插，逐张标图源、仅作评论配图（见 `04` 第九节）。
-- 发布：`prepublish-check-girl.js`（不是 `check-gzh.js`），`publish-girl-*.js`，`author: 姐妹功课`。
+- 图注与尾注（16:26 用户）：独立行 `图N｜…。图源：…` 由 `wechat-styles.js` 自动渲染为 **12px / #888888 / 居中**；文末固定 `图片说明：公开报道中的节目截图及节目方海报，仅作评论配图，如权利人异议联系删除。`（12px 斜体灰，和 REFERENCE 同级）；不手写 HTML。
+- 正文不重复标题：公众号自带主标，渲染用 `markdownToHtml(md, urls, { skipTitle: true })`；md 首行 H1 只给 prepublish / 存档。
+- 文风（16:26 用户：“文风有点冷淡，吃瓜的话可以再激烈点”）：剧综八卦要短句、反问、吐槽、明确站队、情绪递进；激烈只加在语气，事实/引语/网友指控仍逐条标来源。
+- 发布：`prepublish-check-girl.js`（不是 `check-gzh.js`），`publish-girl-*.js`，`author: 姐妹功课`；改已有草稿走 `draft/update`（`update-girl-*.js`）+ `draft/get` 回读；不点发表。
 - 剧综口径：日榜 vs 实时榜、播放量 vs 播放指数、`beaconviewhot` 陷阱。
 
 ## 维护
