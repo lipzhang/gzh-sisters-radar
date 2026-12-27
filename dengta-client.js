@@ -41,7 +41,7 @@ class DengtaClient {
       if (wait > 0) await sleep(wait);
       let response;
       try {
-        response = await fetch(url, { headers: { referer: H5_PAGE, 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', cookie: this._cookieHeader() } });
+        response = await fetch(url, { signal: AbortSignal.timeout(20000), headers: { referer: H5_PAGE, 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36', cookie: this._cookieHeader() } });
       } catch (error) {
         lastError = error;
         await sleep(800 * (attempt + 1));
@@ -67,7 +67,8 @@ class DengtaClient {
       }
       return payload;
     }
-    throw new Error('灯塔签名会话失败: ' + (lastError ? lastError.message : 'token 重试次数已用完'));
+    const cause = lastError && lastError.cause ? ' [' + (lastError.cause.code || lastError.cause.message || String(lastError.cause)) + ']' : '';
+    throw new Error('灯塔签名会话失败: ' + (lastError ? lastError.message + cause : 'token 重试次数已用完'));
   }
 
   async config(configCode) {
