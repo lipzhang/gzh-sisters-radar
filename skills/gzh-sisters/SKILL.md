@@ -21,6 +21,8 @@ description: 写「姐妹功课」女性向公众号的专用流程：选题→�
 
 - 账号：**姐妹功课**（原名「她不是谁」，author 永远写 **姐妹功课**）。
 - AppID：`wx88f0229d0e385697`；公众号ID：`gh_e40c769b2d4f`。
+- **账号简介（2026-12-27 17:45 已更新，78/120 字）**：护肤、美妆、洗护、包包、家庭清洁——女生真会买的东西，公司怎么讲故事、钱花在哪里，我替你做功课；电视剧、综艺每天追，谁在更新、谁在吵、瓜熟没熟，姐妹一起吃。
+  - 后台改法：账号设置 → 简介「修改」→ 弹窗里的 `.dialog .ProseMirror`（ProseMirror 富文本框，不是 textarea）：点击后 Control+A、insertText，核对 78/120 与 #js_intro_counter，点「确定」；页面会刷新，重开简介编辑框核对全文。
 - 模板/脚本目录：`E:\download\mimocode-windows-x64\公众号工具\女生向\`。
 - 稿子目录：`E:\download\mimocode-windows-x64\文章\女生向\<主标>.md`。
 - 配图目录：`E:\download\mimocode-windows-x64\gzh-tools-female-images\<主题>-case\`。
