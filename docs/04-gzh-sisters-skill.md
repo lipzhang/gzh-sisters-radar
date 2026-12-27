@@ -27,7 +27,7 @@ Copy-Item -Recurse .\gzh-sisters-radar\skills\gzh-sisters "$HOME\.dsh\skills\gzh
 - 选立场/人设，消费 + 剧综两条选题线。
 - 成稿三问、标题 17–24 字、1800–2500 字、5–8 个 H2。
 - 排版硬规则：无 markdown 表格、中文全角、禁 `「」`、编号空行、图位、金句、REFERENCE。
-- 配图：姐妹功课奶油底 `#F6F0E4`，文生图/编辑向静物封面，不用剧照/明星照；ljg 工具分轨。
+- 配图：姐妹功课奶油底 `#F6F0E4`，文生图/编辑向静物封面；ljg 工具分轨。**16:05 用户要求剧综稿可搜相关图**：节目方海报/公开报道截图可插，逐张标图源、仅作评论配图（见 `04` 第九节）。
 - 发布：`prepublish-check-girl.js`（不是 `check-gzh.js`），`publish-girl-*.js`，`author: 姐妹功课`。
 - 剧综口径：日榜 vs 实时榜、播放量 vs 播放指数、`beaconviewhot` 陷阱。
 
