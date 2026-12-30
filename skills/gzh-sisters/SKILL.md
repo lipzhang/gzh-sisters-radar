@@ -27,6 +27,7 @@ description: 写「姐妹功课」女性向公众号的专用流程：选题→�
 - 稿子目录：`E:\download\mimocode-windows-x64\文章\女生向\<主标>.md`。
 - 配图目录：`E:\download\mimocode-windows-x64\gzh-tools-female-images\<主题>-case\`。
 - 登录态：`公众号工具\女生向\mp-storage.json`（本号自己的，不要用不断进步的 cookies）。
+  - 2026-12-30 实测：**网页登录态会过期**（设置脚本报 `no token`；API token 正常不代表网页端登录有效）→ 用 `_login-wait-*.js` 开登录页、截二维码给管理员/运营者扫，登录成功保存 `mp-storage.json` 后再设置/发表。设置/发表脚本按草稿标题正则匹配，标题带《》，正则要用不含书名号的片段（如 /陈瑶最后这案/），否则报 `draft not found`。
 - 凭证 `account-config.js`、`mp-storage.json` 只放本地；**绝不要写进稿子、不要 commit 到 GitHub**。
 
 ## 三、定位（2026-09-10 转向 + 2026-12-27 扩线）
