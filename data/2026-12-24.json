@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "reportKind": "final",
   "reportDate": "2026-12-24",
-  "generatedAt": "2026-12-29T08:37:42.105Z",
+  "generatedAt": "2026-12-30T08:11:58.407Z",
   "source": {
     "name": "灯塔专业版官方 H5 网播日榜",
     "page": "https://dengtapro.taopiaopiao.com/webcasts.html?pageRadiusColor=4884ff",
@@ -34,7 +34,7 @@
       "calendar": {
         "showDate": "20261224",
         "startDate": "20240101",
-        "endDate": "20261229",
+        "endDate": "20261230",
         "defaultDateType": "0"
       },
       "market": {
@@ -45,7 +45,7 @@
           "value": "2.20"
         }
       },
-      "capturedAt": "2026-12-29T08:37:42.105Z",
+      "capturedAt": "2026-12-30T08:11:58.407Z",
       "rows": [
         {
           "rank": 1,
@@ -120,7 +120,7 @@
           "daysOnline": 16,
           "updatedAt": "2026-12-25 06:49:26",
           "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1540783",
-          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN014JC0kE9xZxD1wqmG_!!6000000000544-0-alipicbeacon.jpg",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01OWSZU9AijGJ1wqmG_!!6000000000708-0-alipicbeacon.jpg",
           "apiRankChange": -2
         },
         {
@@ -246,7 +246,7 @@
           "daysOnline": 9,
           "updatedAt": "2026-12-25 06:49:26",
           "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1391236",
-          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01o2lZ8N1rZSbCQoDjs_!!6000000005645-0-alipicbeacon.jpg",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01zG42ZajA2xD1wqmG_!!6000000002028-0-alipicbeacon.jpg",
           "apiRankChange": -1
         },
         {
@@ -838,11 +838,11 @@
       "calendar": {
         "showDate": "20261224",
         "startDate": "20190415",
-        "endDate": "20261229",
+        "endDate": "20261230",
         "defaultDateType": "0"
       },
       "market": null,
-      "capturedAt": "2026-12-29T08:37:42.105Z",
+      "capturedAt": "2026-12-30T08:11:58.407Z",
       "rows": [
         {
           "rank": 1,

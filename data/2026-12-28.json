@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "reportKind": "final",
   "reportDate": "2026-12-28",
-  "generatedAt": "2026-12-29T08:37:47.073Z",
+  "generatedAt": "2026-12-30T08:12:03.277Z",
   "source": {
     "name": "灯塔专业版官方 H5 网播日榜",
     "page": "https://dengtapro.taopiaopiao.com/webcasts.html?pageRadiusColor=4884ff",
@@ -34,7 +34,7 @@
       "calendar": {
         "showDate": "20261228",
         "startDate": "20240101",
-        "endDate": "20261229",
+        "endDate": "20261230",
         "defaultDateType": "0"
       },
       "market": {
@@ -45,7 +45,7 @@
           "value": "2.09"
         }
       },
-      "capturedAt": "2026-12-29T08:37:47.073Z",
+      "capturedAt": "2026-12-30T08:12:03.277Z",
       "rows": [
         {
           "rank": 1,
@@ -145,7 +145,7 @@
           "daysOnline": 20,
           "updatedAt": "2026-12-29 06:49:52",
           "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1540783",
-          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN014JC0kE9xZxD1wqmG_!!6000000000544-0-alipicbeacon.jpg",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01OWSZU9AijGJ1wqmG_!!6000000000708-0-alipicbeacon.jpg",
           "apiRankChange": 0
         },
         {
@@ -220,7 +220,7 @@
           "daysOnline": 13,
           "updatedAt": "2026-12-29 06:49:52",
           "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1391236",
-          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01o2lZ8N1rZSbCQoDjs_!!6000000005645-0-alipicbeacon.jpg",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01zG42ZajA2xD1wqmG_!!6000000002028-0-alipicbeacon.jpg",
           "apiRankChange": 1
         },
         {
@@ -837,11 +837,11 @@
       "calendar": {
         "showDate": "20261228",
         "startDate": "20190415",
-        "endDate": "20261229",
+        "endDate": "20261230",
         "defaultDateType": "0"
       },
       "market": null,
-      "capturedAt": "2026-12-29T08:37:47.073Z",
+      "capturedAt": "2026-12-30T08:12:03.277Z",
       "rows": [
         {
           "rank": 1,
@@ -1263,7 +1263,7 @@
         {
           "rank": 20,
           "mediaId": "1675932",
-          "name": "沿着边境看中国 第三季",
+          "name": "沿着边境看中国第三季",
           "sharePct": 0.7157055298913011,
           "vvCnt": 263,
           "vvCntWithUnit": null,
@@ -1271,8 +1271,7 @@
           "platforms": "多平台",
           "platformCode": "youku,iqiyi,tencent,mango,bilibili",
           "genres": [
-            "真人秀",
-            "其他"
+            "真人秀"
           ],
           "openDay": "20261227",
           "openDayStr": "上线2天",
@@ -2029,11 +2028,11 @@
           2
         ],
         [
-          "其他",
-          2
+          "访谈",
+          1
         ],
         [
-          "访谈",
+          "竞技",
           1
         ]
       ],
@@ -2147,7 +2146,7 @@
       "absentFromPrevTop30": [
         {
           "mediaId": "1675932",
-          "name": "沿着边境看中国 第三季",
+          "name": "沿着边境看中国第三季",
           "rank": 20,
           "prevRank": null,
           "rankDelta": null,
@@ -2369,7 +2368,7 @@
         },
         {
           "mediaId": "1675932",
-          "name": "沿着边境看中国 第三季",
+          "name": "沿着边境看中国第三季",
           "rank": 20,
           "prevRank": null,
           "rankDelta": null,

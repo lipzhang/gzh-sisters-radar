@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "reportKind": "final",
   "reportDate": "2026-12-23",
-  "generatedAt": "2026-12-29T08:37:40.871Z",
+  "generatedAt": "2026-12-30T08:11:56.435Z",
   "source": {
     "name": "灯塔专业版官方 H5 网播日榜",
     "page": "https://dengtapro.taopiaopiao.com/webcasts.html?pageRadiusColor=4884ff",
@@ -34,7 +34,7 @@
       "calendar": {
         "showDate": "20261223",
         "startDate": "20240101",
-        "endDate": "20261229",
+        "endDate": "20261230",
         "defaultDateType": "0"
       },
       "market": {
@@ -45,7 +45,7 @@
           "value": "2.10"
         }
       },
-      "capturedAt": "2026-12-29T08:37:40.871Z",
+      "capturedAt": "2026-12-30T08:11:56.435Z",
       "rows": [
         {
           "rank": 1,
@@ -69,7 +69,7 @@
           "daysOnline": 15,
           "updatedAt": "2026-12-24 06:52:40",
           "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1540783",
-          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN014JC0kE9xZxD1wqmG_!!6000000000544-0-alipicbeacon.jpg",
+          "poster": "https://gw.alicdn.com/tfscom/i1/O1CN01OWSZU9AijGJ1wqmG_!!6000000000708-0-alipicbeacon.jpg",
           "apiRankChange": 0
         },
         {
@@ -221,7 +221,7 @@
           "daysOnline": 8,
           "updatedAt": "2026-12-24 06:52:40",
           "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1391236",
-          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01o2lZ8N1rZSbCQoDjs_!!6000000005645-0-alipicbeacon.jpg",
+          "poster": "https://gw.alicdn.com/tfscom/i3/O1CN01zG42ZajA2xD1wqmG_!!6000000002028-0-alipicbeacon.jpg",
           "apiRankChange": 1
         },
         {
@@ -838,11 +838,11 @@
       "calendar": {
         "showDate": "20261223",
         "startDate": "20190415",
-        "endDate": "20261229",
+        "endDate": "20261230",
         "defaultDateType": "0"
       },
       "market": null,
-      "capturedAt": "2026-12-29T08:37:40.871Z",
+      "capturedAt": "2026-12-30T08:11:56.435Z",
       "rows": [
         {
           "rank": 1,
@@ -1519,9 +1519,9 @@
       "cr10": 57.68,
       "cr30": 81,
       "leadOver2Pp": 0.62,
-      "previousCr3": 30.18,
-      "previousCr5": 42.72,
-      "previousCr10": 57.52,
+      "previousCr3": null,
+      "previousCr5": null,
+      "previousCr10": null,
       "platformCodes": {
         "爱奇艺": 11,
         "腾讯视频": 9,
@@ -1567,262 +1567,159 @@
       "medianDaysOnline": 20,
       "fresh7": 6,
       "old30": 9,
-      "risers": [
-        {
-          "mediaId": "1525892",
-          "name": "火场追凶",
-          "rank": 9,
-          "prevRank": 11,
-          "rankDelta": 2,
-          "sharePct": 2.5,
-          "shareDeltaPp": 0.14,
-          "vvDeltaPct": 7.44
-        },
-        {
-          "mediaId": "1391236",
-          "name": "广州风云",
-          "rank": 7,
-          "prevRank": 8,
-          "rankDelta": 1,
-          "sharePct": 3.2,
-          "shareDeltaPp": 0.13,
-          "vvDeltaPct": 5.89
-        },
-        {
-          "mediaId": "1517894",
-          "name": "兰香如故",
-          "rank": 25,
-          "prevRank": 26,
-          "rankDelta": 1,
-          "sharePct": 0.78,
-          "shareDeltaPp": 0.02,
-          "vvDeltaPct": 3.65
-        },
-        {
-          "mediaId": "1673471",
-          "name": "请再好好活一次",
-          "rank": 24,
-          "prevRank": 25,
-          "rankDelta": 1,
-          "sharePct": 0.8,
-          "shareDeltaPp": 0.01,
-          "vvDeltaPct": 2.51
-        }
-      ],
-      "fallers": [
-        {
-          "mediaId": "1670702",
-          "name": "风景这边独好",
-          "rank": 27,
-          "prevRank": 22,
-          "rankDelta": -5,
-          "sharePct": 0.71,
-          "shareDeltaPp": -0.3,
-          "vvDeltaPct": -29
-        },
-        {
-          "mediaId": "1659075",
-          "name": "你好，我是警察",
-          "rank": 26,
-          "prevRank": 24,
-          "rankDelta": -2,
-          "sharePct": 0.73,
-          "shareDeltaPp": -0.08,
-          "vvDeltaPct": -8.3
-        },
-        {
-          "mediaId": "1394197",
-          "name": "两京十五日",
-          "rank": 8,
-          "prevRank": 7,
-          "rankDelta": -1,
-          "sharePct": 2.82,
-          "shareDeltaPp": -0.29,
-          "vvDeltaPct": -8
-        },
-        {
-          "mediaId": "1577468",
-          "name": "疾风劲草",
-          "rank": 10,
-          "prevRank": 9,
-          "rankDelta": -1,
-          "sharePct": 2.33,
-          "shareDeltaPp": -0.19,
-          "vvDeltaPct": -6.16
-        },
-        {
-          "mediaId": "1618188",
-          "name": "胜意昭华",
-          "rank": 11,
-          "prevRank": 10,
-          "rankDelta": -1,
-          "sharePct": 2.29,
-          "shareDeltaPp": -0.13,
-          "vvDeltaPct": -3.97
-        }
-      ],
-      "absentFromPrevTop30": [
-        {
-          "mediaId": "1675500",
-          "name": "八尾",
-          "rank": 16,
-          "prevRank": null,
-          "rankDelta": null,
-          "sharePct": 1.47,
-          "shareDeltaPp": null,
-          "vvDeltaPct": null
-        }
-      ],
+      "risers": [],
+      "fallers": [],
+      "absentFromPrevTop30": [],
       "changes": [
         {
           "mediaId": "1540783",
           "name": "云初令",
           "rank": 1,
-          "prevRank": 1,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 11.19,
-          "shareDeltaPp": -0.59,
-          "vvDeltaPct": -3.55
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1543705",
           "name": "新聊斋",
           "rank": 2,
-          "prevRank": 2,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 10.57,
-          "shareDeltaPp": 0.79,
-          "vvDeltaPct": 9.7
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1616543",
           "name": "心诉",
           "rank": 3,
-          "prevRank": 3,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 9.92,
-          "shareDeltaPp": 1.3,
-          "vvDeltaPct": 16.8
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1584458",
           "name": "此刻的生活",
           "rank": 4,
-          "prevRank": 4,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 5.96,
-          "shareDeltaPp": -1.25,
-          "vvDeltaPct": -16.06
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1508466",
           "name": "隐瞒之事",
           "rank": 5,
-          "prevRank": 5,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 5.58,
-          "shareDeltaPp": 0.26,
-          "vvDeltaPct": 6.5
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1583740",
           "name": "古乐风华录",
           "rank": 6,
-          "prevRank": 6,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 3.6,
-          "shareDeltaPp": -0.09,
-          "vvDeltaPct": -0.82
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1391236",
           "name": "广州风云",
           "rank": 7,
-          "prevRank": 8,
-          "rankDelta": 1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 3.2,
-          "shareDeltaPp": 0.13,
-          "vvDeltaPct": 5.89
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1394197",
           "name": "两京十五日",
           "rank": 8,
-          "prevRank": 7,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 2.82,
-          "shareDeltaPp": -0.29,
-          "vvDeltaPct": -8
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1525892",
           "name": "火场追凶",
           "rank": 9,
-          "prevRank": 11,
-          "rankDelta": 2,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 2.5,
-          "shareDeltaPp": 0.14,
-          "vvDeltaPct": 7.44
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1577468",
           "name": "疾风劲草",
           "rank": 10,
-          "prevRank": 9,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 2.33,
-          "shareDeltaPp": -0.19,
-          "vvDeltaPct": -6.16
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1618188",
           "name": "胜意昭华",
           "rank": 11,
-          "prevRank": 10,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 2.29,
-          "shareDeltaPp": -0.13,
-          "vvDeltaPct": -3.97
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1673888",
           "name": "她的引力",
           "rank": 12,
-          "prevRank": 12,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 2.09,
-          "shareDeltaPp": 0.28,
-          "vvDeltaPct": 17.15
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1456529",
           "name": "风生水起",
           "rank": 13,
-          "prevRank": 13,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.67,
-          "shareDeltaPp": -0.09,
-          "vvDeltaPct": -3.63
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1673998",
           "name": "她们的罪名",
           "rank": 14,
-          "prevRank": 14,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.6,
-          "shareDeltaPp": -0.01,
-          "vvDeltaPct": 0.86
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1577466",
           "name": "嫁金钗",
           "rank": 15,
-          "prevRank": 15,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.55,
-          "shareDeltaPp": 0,
-          "vvDeltaPct": 1.81
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1675500",
@@ -1838,141 +1735,141 @@
           "mediaId": "1577479",
           "name": "谷雨",
           "rank": 17,
-          "prevRank": 16,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.37,
-          "shareDeltaPp": -0.03,
-          "vvDeltaPct": -0.74
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1517916",
           "name": "多喜一家人",
           "rank": 18,
-          "prevRank": 17,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.25,
-          "shareDeltaPp": -0.12,
-          "vvDeltaPct": -7.22
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1673032",
           "name": "大事件",
           "rank": 19,
-          "prevRank": 18,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.13,
-          "shareDeltaPp": -0.12,
-          "vvDeltaPct": -8.6
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1470999",
           "name": "伟大的长征",
           "rank": 20,
-          "prevRank": 19,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.07,
-          "shareDeltaPp": -0.06,
-          "vvDeltaPct": -4.25
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1470468",
           "name": "不为人知的故事",
           "rank": 21,
-          "prevRank": 20,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.04,
-          "shareDeltaPp": -0.05,
-          "vvDeltaPct": -3.17
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1647359",
           "name": "同行相轻",
           "rank": 22,
-          "prevRank": 21,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.01,
-          "shareDeltaPp": -0.08,
-          "vvDeltaPct": -6.33
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1514353",
           "name": "小城良方",
           "rank": 23,
-          "prevRank": 23,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.82,
-          "shareDeltaPp": -0.05,
-          "vvDeltaPct": -4.06
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1673471",
           "name": "请再好好活一次",
           "rank": 24,
-          "prevRank": 25,
-          "rankDelta": 1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.8,
-          "shareDeltaPp": 0.01,
-          "vvDeltaPct": 2.51
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1517894",
           "name": "兰香如故",
           "rank": 25,
-          "prevRank": 26,
-          "rankDelta": 1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.78,
-          "shareDeltaPp": 0.02,
-          "vvDeltaPct": 3.65
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1659075",
           "name": "你好，我是警察",
           "rank": 26,
-          "prevRank": 24,
-          "rankDelta": -2,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.73,
-          "shareDeltaPp": -0.08,
-          "vvDeltaPct": -8.3
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1670702",
           "name": "风景这边独好",
           "rank": 27,
-          "prevRank": 22,
-          "rankDelta": -5,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.71,
-          "shareDeltaPp": -0.3,
-          "vvDeltaPct": -29
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1550572",
           "name": "早春晴朗",
           "rank": 28,
-          "prevRank": 27,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.7,
-          "shareDeltaPp": 0.02,
-          "vvDeltaPct": 5.18
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1547038",
           "name": "玉簟秋",
           "rank": 29,
-          "prevRank": 28,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.64,
-          "shareDeltaPp": -0.02,
-          "vvDeltaPct": -1.59
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         },
         {
           "mediaId": "1673831",
           "name": "法医罪影",
           "rank": 30,
-          "prevRank": 29,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.63,
-          "shareDeltaPp": -0.03,
-          "vvDeltaPct": -2.49
+          "shareDeltaPp": null,
+          "vvDeltaPct": null
         }
       ]
     },
@@ -1988,9 +1885,9 @@
       "cr10": 74.27,
       "cr30": 92.51,
       "leadOver2Pp": 0.39,
-      "previousCr3": 46.11,
-      "previousCr5": 61.73,
-      "previousCr10": 78.02,
+      "previousCr3": null,
+      "previousCr5": null,
+      "previousCr10": null,
       "platformCodes": {
         "芒果TV": 14,
         "腾讯视频": 12,
@@ -2037,241 +1934,128 @@
       "medianDaysOnline": 65,
       "fresh7": 1,
       "old30": 22,
-      "risers": [
-        {
-          "mediaId": "1672364",
-          "name": "单程博弈法",
-          "rank": 19,
-          "prevRank": 30,
-          "rankDelta": 11,
-          "sharePct": 0.88,
-          "shareDeltaPp": 0.54,
-          "vvDeltaPct": null
-        },
-        {
-          "mediaId": "1584217",
-          "name": "爱的修学旅行 第二季",
-          "rank": 7,
-          "prevRank": 14,
-          "rankDelta": 7,
-          "sharePct": 3.93,
-          "shareDeltaPp": 2.79,
-          "vvDeltaPct": null
-        },
-        {
-          "mediaId": "1637471",
-          "name": "背后2",
-          "rank": 14,
-          "prevRank": 19,
-          "rankDelta": 5,
-          "sharePct": 1.55,
-          "shareDeltaPp": 0.98,
-          "vvDeltaPct": null
-        },
-        {
-          "mediaId": "1609032",
-          "name": "偏爱之恋 第二季",
-          "rank": 5,
-          "prevRank": 8,
-          "rankDelta": 3,
-          "sharePct": 6.52,
-          "shareDeltaPp": 2.98,
-          "vvDeltaPct": null
-        },
-        {
-          "mediaId": "1630269",
-          "name": "披荆斩棘 2026",
-          "rank": 20,
-          "prevRank": 22,
-          "rankDelta": 2,
-          "sharePct": 0.76,
-          "shareDeltaPp": 0.23,
-          "vvDeltaPct": null
-        }
-      ],
-      "fallers": [
-        {
-          "mediaId": "1584213",
-          "name": "名侦探学院 第十季",
-          "rank": 26,
-          "prevRank": 20,
-          "rankDelta": -6,
-          "sharePct": 0.56,
-          "shareDeltaPp": 0.02,
-          "vvDeltaPct": null
-        },
-        {
-          "mediaId": "1600891",
-          "name": "奔跑吧 第十季",
-          "rank": 21,
-          "prevRank": 17,
-          "rankDelta": -4,
-          "sharePct": 0.67,
-          "shareDeltaPp": 0.01,
-          "vvDeltaPct": null
-        },
-        {
-          "mediaId": "1610852",
-          "name": "开始推理吧 第四季",
-          "rank": 25,
-          "prevRank": 21,
-          "rankDelta": -4,
-          "sharePct": 0.57,
-          "shareDeltaPp": 0.03,
-          "vvDeltaPct": null
-        },
-        {
-          "mediaId": "1583476",
-          "name": "地球超新鲜 第二季",
-          "rank": 22,
-          "prevRank": 18,
-          "rankDelta": -4,
-          "sharePct": 0.63,
-          "shareDeltaPp": 0.04,
-          "vvDeltaPct": null
-        },
-        {
-          "mediaId": "1591980",
-          "name": "你好，星期六 2026",
-          "rank": 9,
-          "prevRank": 6,
-          "rankDelta": -3,
-          "sharePct": 3.02,
-          "shareDeltaPp": -0.82,
-          "vvDeltaPct": null
-        }
-      ],
-      "absentFromPrevTop30": [
-        {
-          "mediaId": "1673290",
-          "name": "老有意思群友会",
-          "rank": 13,
-          "prevRank": null,
-          "rankDelta": null,
-          "sharePct": 1.56,
-          "shareDeltaPp": null,
-          "vvDeltaPct": null
-        }
-      ],
+      "risers": [],
+      "fallers": [],
+      "absentFromPrevTop30": [],
       "changes": [
         {
           "mediaId": "1650961",
           "name": "后会友期",
           "rank": 1,
-          "prevRank": 1,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 14.38,
-          "shareDeltaPp": -2.59,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1647196",
           "name": "现在就出发 第四季",
           "rank": 2,
-          "prevRank": 3,
-          "rankDelta": 1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 13.99,
-          "shareDeltaPp": -0.44,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1670490",
           "name": "五哈 特别篇",
           "rank": 3,
-          "prevRank": 2,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 11.64,
-          "shareDeltaPp": -3.07,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1670703",
           "name": "喜人奇妙夜 第三季",
           "rank": 4,
-          "prevRank": 4,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 10.63,
-          "shareDeltaPp": -0.82,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1609032",
           "name": "偏爱之恋 第二季",
           "rank": 5,
-          "prevRank": 8,
-          "rankDelta": 3,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 6.52,
-          "shareDeltaPp": 2.98,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1658178",
           "name": "奔跑吧·大湾区篇",
           "rank": 6,
-          "prevRank": 5,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 3.99,
-          "shareDeltaPp": -0.18,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1584217",
           "name": "爱的修学旅行 第二季",
           "rank": 7,
-          "prevRank": 14,
-          "rankDelta": 7,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 3.93,
-          "shareDeltaPp": 2.79,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1661639",
           "name": "日落时分说爱你 第二季",
           "rank": 8,
-          "prevRank": 7,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 3.6,
-          "shareDeltaPp": -0.15,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1591980",
           "name": "你好，星期六 2026",
           "rank": 9,
-          "prevRank": 6,
-          "rankDelta": -3,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 3.02,
-          "shareDeltaPp": -0.82,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1606481",
           "name": "宇宙闪烁请注意第2季",
           "rank": 10,
-          "prevRank": 9,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 2.57,
-          "shareDeltaPp": -0.12,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1583634",
           "name": "声生不息·天涯共此时",
           "rank": 11,
-          "prevRank": 11,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.9,
-          "shareDeltaPp": 0.04,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1674350",
           "name": "旷野地图加载中",
           "rank": 12,
-          "prevRank": 10,
-          "rankDelta": -2,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.76,
-          "shareDeltaPp": -0.71,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
@@ -2288,170 +2072,170 @@
           "mediaId": "1637471",
           "name": "背后2",
           "rank": 14,
-          "prevRank": 19,
-          "rankDelta": 5,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.55,
-          "shareDeltaPp": 0.98,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1670289",
           "name": "先出发再说",
           "rank": 15,
-          "prevRank": 12,
-          "rankDelta": -3,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.41,
-          "shareDeltaPp": -0.24,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1649620",
           "name": "音乐缘计划 第三季",
           "rank": 16,
-          "prevRank": 13,
-          "rankDelta": -3,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 1.33,
-          "shareDeltaPp": -0.09,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1602624",
           "name": "哈哈哈哈哈 第六季",
           "rank": 17,
-          "prevRank": 16,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.96,
-          "shareDeltaPp": 0.06,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1668184",
           "name": "好好生活",
           "rank": 18,
-          "prevRank": 15,
-          "rankDelta": -3,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.9,
-          "shareDeltaPp": -0.18,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1672364",
           "name": "单程博弈法",
           "rank": 19,
-          "prevRank": 30,
-          "rankDelta": 11,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.88,
-          "shareDeltaPp": 0.54,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1630269",
           "name": "披荆斩棘 2026",
           "rank": 20,
-          "prevRank": 22,
-          "rankDelta": 2,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.76,
-          "shareDeltaPp": 0.23,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1600891",
           "name": "奔跑吧 第十季",
           "rank": 21,
-          "prevRank": 17,
-          "rankDelta": -4,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.67,
-          "shareDeltaPp": 0.01,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1583476",
           "name": "地球超新鲜 第二季",
           "rank": 22,
-          "prevRank": 18,
-          "rankDelta": -4,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.63,
-          "shareDeltaPp": 0.04,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1613511",
           "name": "当家爸爸的聚会 第二季",
           "rank": 23,
-          "prevRank": 24,
-          "rankDelta": 1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.59,
-          "shareDeltaPp": 0.13,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1621162",
           "name": "花儿与少年2026",
           "rank": 24,
-          "prevRank": 23,
-          "rankDelta": -1,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.57,
-          "shareDeltaPp": 0.08,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1610852",
           "name": "开始推理吧 第四季",
           "rank": 25,
-          "prevRank": 21,
-          "rankDelta": -4,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.57,
-          "shareDeltaPp": 0.03,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1584213",
           "name": "名侦探学院 第十季",
           "rank": 26,
-          "prevRank": 20,
-          "rankDelta": -6,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.56,
-          "shareDeltaPp": 0.02,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1614279",
           "name": "天赐的声音 第七季",
           "rank": 27,
-          "prevRank": 25,
-          "rankDelta": -2,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.45,
-          "shareDeltaPp": 0.01,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1627485",
           "name": "心动的信号 第九季",
           "rank": 28,
-          "prevRank": 26,
-          "rankDelta": -2,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.42,
-          "shareDeltaPp": 0.02,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1589446",
           "name": "这是我的西游 第二季",
           "rank": 29,
-          "prevRank": 29,
-          "rankDelta": 0,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.39,
-          "shareDeltaPp": 0.02,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         },
         {
           "mediaId": "1612425",
           "name": "半熟恋人 第五季",
           "rank": 30,
-          "prevRank": 28,
-          "rankDelta": -2,
+          "prevRank": null,
+          "rankDelta": null,
           "sharePct": 0.38,
-          "shareDeltaPp": 0.01,
+          "shareDeltaPp": null,
           "vvDeltaPct": null
         }
       ]
