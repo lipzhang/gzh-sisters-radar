@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "reportKind": "final",
   "reportDate": "2026-12-28",
-  "generatedAt": "2026-12-30T08:12:03.277Z",
+  "generatedAt": "2026-12-31T08:14:41.616Z",
   "source": {
     "name": "灯塔专业版官方 H5 网播日榜",
     "page": "https://dengtapro.taopiaopiao.com/webcasts.html?pageRadiusColor=4884ff",
@@ -34,7 +34,7 @@
       "calendar": {
         "showDate": "20261228",
         "startDate": "20240101",
-        "endDate": "20261230",
+        "endDate": "20261231",
         "defaultDateType": "0"
       },
       "market": {
@@ -45,7 +45,7 @@
           "value": "2.09"
         }
       },
-      "capturedAt": "2026-12-30T08:12:03.277Z",
+      "capturedAt": "2026-12-31T08:14:41.616Z",
       "rows": [
         {
           "rank": 1,
@@ -395,7 +395,7 @@
           "daysOnline": 1,
           "updatedAt": "2026-12-29 06:49:52",
           "detailUrl": "https://dengtapro.taopiaopiao.com/movie-detail.html?hideTitlebar=true&transparentStatusBar=true&mediaId=1512185",
-          "poster": "https://gw.alicdn.com/tfscom/i2/O1CN01RpQ2hS8vlsE1wqmG_!!6000000005317-2-alipicbeacon.png",
+          "poster": "https://gw.alicdn.com/tfscom/i4/O1CN01f0dXgqO4ufE2vHEG_!!6000000007349-2-alipicbeacon.png",
           "apiRankChange": null
         },
         {
@@ -837,11 +837,11 @@
       "calendar": {
         "showDate": "20261228",
         "startDate": "20190415",
-        "endDate": "20261230",
+        "endDate": "20261231",
         "defaultDateType": "0"
       },
       "market": null,
-      "capturedAt": "2026-12-30T08:12:03.277Z",
+      "capturedAt": "2026-12-31T08:14:41.616Z",
       "rows": [
         {
           "rank": 1,
