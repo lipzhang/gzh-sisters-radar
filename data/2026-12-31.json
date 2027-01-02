@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "reportKind": "final",
   "reportDate": "2026-12-31",
-  "generatedAt": "2027-01-01T08:41:25.712Z",
+  "generatedAt": "2027-01-02T08:00:45.943Z",
   "source": {
     "name": "灯塔专业版官方 H5 网播日榜",
     "page": "https://dengtapro.taopiaopiao.com/webcasts.html?pageRadiusColor=4884ff",
@@ -34,7 +34,7 @@
       "calendar": {
         "showDate": "20261231",
         "startDate": "20240101",
-        "endDate": "20270101",
+        "endDate": "20270102",
         "defaultDateType": "0"
       },
       "market": {
@@ -45,7 +45,7 @@
           "value": "1.99"
         }
       },
-      "capturedAt": "2027-01-01T08:41:25.712Z",
+      "capturedAt": "2027-01-02T08:00:45.943Z",
       "rows": [
         {
           "rank": 1,
@@ -837,11 +837,11 @@
       "calendar": {
         "showDate": "20261231",
         "startDate": "20190415",
-        "endDate": "20270101",
+        "endDate": "20270102",
         "defaultDateType": "0"
       },
       "market": null,
-      "capturedAt": "2027-01-01T08:41:25.712Z",
+      "capturedAt": "2027-01-02T08:00:45.943Z",
       "rows": [
         {
           "rank": 1,
