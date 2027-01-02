@@ -28,6 +28,7 @@ description: 写「姐妹功课」女性向公众号的专用流程：选题→�
 - 配图目录：`E:\download\mimocode-windows-x64\gzh-tools-female-images\<主题>-case\`。
 - 登录态：`公众号工具\女生向\mp-storage.json`（本号自己的，不要用不断进步的 cookies）。
   - 2026-12-30 实测：**网页登录态会过期**（设置脚本报 `no token`；API token 正常不代表网页端登录有效）→ 用 `_login-wait-*.js` 开登录页、截二维码给管理员/运营者扫，登录成功保存 `mp-storage.json` 后再设置/发表。设置/发表脚本按草稿标题正则匹配，标题带《》，正则要用不含书名号的片段（如 /陈瑶最后这案/），否则报 `draft not found`。
+  - 2027-01-02 实测：**IP 白名单上限 20 条**；满了先删最早不用的旧 IP 再追加（这次删 112.44.59.9 加 123.138.21.72）。`_addip` 脚本必须满 20 先 `shift()` 再 `push(NEW_IP)`；若先 push 再 `.slice(0,20)` 新 IP 会被静默截掉、扫码后仍 40164（已修在 `_addip-0102.js`）。
 - 凭证 `account-config.js`、`mp-storage.json` 只放本地；**绝不要写进稿子、不要 commit 到 GitHub**。
 
 ## 三、定位（2026-09-10 转向 + 2026-12-27 扩线）
